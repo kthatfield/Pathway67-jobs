@@ -517,6 +517,18 @@
       "url": "https://www.wicys.org/event/wicys-florida-affiliate-lets-get-ready-for-wicys-2027/"
     },
     {
+      "name": "HackRange mentorship",
+      "place": "Online, started in Southwest Florida",
+      "what": "A 13-week cybersecurity mentorship with a weekly live class on Zoom and your own practice lab. Working security professionals volunteer to teach it. Tim Rice, a chief information security officer, founded it in 2020.",
+      "cost": "Free if you are accepted",
+      "note": "Mostly by invitation, so sign up on the site or message HackRange on LinkedIn. Plan on 3 to 5 hours a week plus class, with your camera on. You must be in the United States. No age rule is posted, so ask first if you are under 18.",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.hackrange.org/"
+    },
+    {
       "name": "InfraGard Tampa Bay",
       "place": "Tampa Bay",
       "counties": [
