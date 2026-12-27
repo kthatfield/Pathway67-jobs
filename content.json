@@ -45,6 +45,20 @@
       "url": "https://girlswhocode.com/programs/pathways"
     },
     {
+      "id": "maglab-reu",
+      "name": "National MagLab summer research, 2027",
+      "org": "Florida State University and the University of Florida",
+      "who": "College students, 18 by the start date",
+      "level": "College",
+      "where": "Tallahassee or Gainesville",
+      "pay": "$6,500, plus housing if you need it and up to $800 for travel",
+      "citizenship": "U.S. citizens and permanent residents",
+      "closes": "2027-01-08",
+      "tip": "It runs May 24 to July 30. You need a resume, transcripts, and one or two references.",
+      "url": "https://nationalmaglab.org/education/college-students/reu/",
+      "florida": true
+    },
+    {
       "id": "afrl-scholars",
       "name": "AFRL Scholars, summer 2027",
       "org": "Air Force Research Laboratory",
@@ -74,6 +88,19 @@
       "florida": true
     },
     {
+      "id": "lanl-quantum",
+      "name": "Quantum Computing Summer School, 2027",
+      "org": "Los Alamos National Laboratory",
+      "who": "College juniors and seniors, and new graduate students",
+      "level": "College",
+      "where": "Los Alamos, New Mexico",
+      "pay": "$15,000 to $22,000 for the summer",
+      "citizenship": "Open to U.S. and non-U.S. citizens",
+      "closes": "2027-01-17",
+      "tip": "About 20 spots. It runs June 7 to August 13. Python and some quantum background help.",
+      "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool"
+    },
+    {
       "id": "nih-sip",
       "name": "NIH Summer Internship Program 2027",
       "org": "National Institutes of Health",
@@ -100,6 +127,36 @@
       "closesNote": "11:59 PM Eastern",
       "tip": "This used to be for high school students. Older lists are wrong. You need a 3.0 GPA.",
       "url": "https://about.bankofamerica.com/en/making-an-impact/student-leaders-program-faq"
+    },
+    {
+      "id": "fsu-young-scholars",
+      "name": "FSU Young Scholars Program, summer 2027",
+      "org": "Florida State University",
+      "who": "Florida students finishing 11th grade, with a 3.0 GPA and a top 10% math test score",
+      "level": "High school",
+      "where": "Tallahassee, living on campus",
+      "pay": "This is a program, not a job. Cost is not posted, so ask.",
+      "citizenship": "Florida residents. No citizenship rule posted.",
+      "opens": "2027-01-01",
+      "closes": "2027-02-15",
+      "tip": "Six weeks of math and science, June 6 to July 17. You need to have taken or be taking Pre-Calculus.",
+      "url": "https://ysp.osta.fsu.edu/",
+      "florida": true
+    },
+    {
+      "id": "uf-gator-ai",
+      "name": "UF Gator AI Camp, summer 2027",
+      "org": "University of Florida",
+      "who": "Students in 9th or 10th grade now, at a Florida high school",
+      "level": "High school",
+      "where": "Gainesville, living on campus",
+      "pay": "This is a camp, not a job. It costs $1,800 plus a $25 fee, with some need-based aid.",
+      "citizenship": "Florida residents. No citizenship rule posted.",
+      "opens": "2027-01-06",
+      "closes": "2027-02-24",
+      "tip": "It runs July 18 to 30. There is no minimum GPA. Ask about aid when you apply.",
+      "url": "https://www.cpet.ufl.edu/students/uf-cpet-summer-programs/gator-artificial-intelligence-camp/",
+      "florida": true
     },
     {
       "id": "nasa-ostem",
@@ -877,6 +934,14 @@
         "College"
       ],
       "url": "https://nationalcyberleague.org/competition"
+    },
+    {
+      "date": "2027-04-30",
+      "what": "Lower price of $550 ends for the UCF laser and photonics camp, for students entering grades 10 to 12",
+      "stages": [
+        "High school"
+      ],
+      "url": "https://creol.ucf.edu/summercamp/"
     }
   ],
   "grants": [
