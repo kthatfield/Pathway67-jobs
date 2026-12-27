@@ -358,6 +358,18 @@
   },
   "nationalGroups": [
     {
+      "name": "US Cyber Games",
+      "what": "A free national program that starts with the US Cyber Open, an online contest with a separate room for beginners. Top U.S. players can try out for the US Cyber Team, which competes around the world.",
+      "cost": "Free",
+      "note": "The 2026 Open ran June 4 to 14. The 2027 dates are not posted yet. Team members must be U.S. citizens, and age limits apply. The age rule for the Open is not clear, so ask first if you are under 18.",
+      "stages": [
+        "High school",
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.uscybergames.com/"
+    },
+    {
       "name": "CyberPatriot",
       "what": "Teams of 2 to 6 students find and fix security problems on practice computers.",
       "cost": "$175 a team for middle school, $225 for high school. ROTC and other military youth teams are free.",
@@ -368,6 +380,30 @@
         "Teachers"
       ],
       "url": "https://afaconnect.org/programs/cyberpatriot"
+    },
+    {
+      "name": "CyLab Security Academy (formerly picoCTF)",
+      "what": "Free online security puzzles from Carnegie Mellon, open all year. The next big contest, CyLab prime CTF, runs March 10 to 17, 2027.",
+      "cost": "Free",
+      "note": "Made for middle school students through adults. Check the contest rules for age and prize limits.",
+      "stages": [
+        "Middle school",
+        "High school",
+        "College",
+        "Teachers"
+      ],
+      "url": "https://www.cylabacademy.org/"
+    },
+    {
+      "name": "National Cyber League",
+      "what": "An online contest with a practice game, a solo weekend, and a team weekend. The spring 2027 games run March 29 to April 25.",
+      "cost": "$45, or $55 if you sign up late",
+      "note": "Sign up from January 25 to March 26, 2027. Late sign-up ends March 30. Check the rules to see if you can enter.",
+      "stages": [
+        "High school",
+        "College"
+      ],
+      "url": "https://nationalcyberleague.org/competition"
     },
     {
       "name": "Girls Who Code Clubs",
@@ -808,12 +844,32 @@
       "url": "https://hackmiami.com/"
     },
     {
+      "date": "2027-03-10",
+      "what": "CyLab prime CTF starts. It is free and online, and ends March 17",
+      "stages": [
+        "Middle school",
+        "High school",
+        "College",
+        "Teachers"
+      ],
+      "url": "https://www.cylabacademy.org/"
+    },
+    {
       "date": "2027-03-22",
       "what": "SOF Week early price ends for schools and companies",
       "stages": [
         "Working adults"
       ],
       "url": "https://sofweek.org/registration/"
+    },
+    {
+      "date": "2027-03-26",
+      "what": "Last day to join the National Cyber League spring season for $45",
+      "stages": [
+        "High school",
+        "College"
+      ],
+      "url": "https://nationalcyberleague.org/competition"
     }
   ],
   "grants": [
