@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "tables": {
+    "grants": {
+      "corrections": [],
+      "hidden": [],
+      "additions": []
+    },
+    "events": {
+      "corrections": [],
+      "hidden": [],
+      "additions": []
+    },
+    "community": {
+      "corrections": [],
+      "hidden": [],
+      "additions": []
+    },
+    "companies": {
+      "corrections": [],
+      "hidden": [],
+      "additions": []
+    },
+    "professional_development": {
+      "corrections": [],
+      "hidden": [],
+      "additions": []
+    },
+    "educator_resources": {
+      "corrections": [],
+      "hidden": [],
+      "additions": []
+    }
+  }
+}

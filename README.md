@@ -13,3 +13,7 @@ Deadlines, events, clubs, grants, training, and exam advice for the rest of the 
 ## listings.json
 
 Corrections, additions, and hidden entries for the opportunities directory and Student jobs, laid over the website's database. The current public list is at https://pathway67.lovable.app/listings.txt. A listing checked later in the database wins over an entry here. Run `node validate-listings.mjs` before every change.
+
+## directory.json
+
+The same idea for grants, events, community groups, employers, teacher training, and classroom resources. `directory-spec.json` lists the fields that may change. Current public lists are linked from https://pathway67.lovable.app/directory.txt. Run `node validate-directory.mjs` before every change. Claude reviews these on the 8th and 22nd of each month.
