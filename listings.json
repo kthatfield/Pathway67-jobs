@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "corrections": [
+    { "slug": "fbi-honors-internship", "checkedOn": "2026-12-27", "set": { "deadline": null, "deadline_note": "Closed for 2027", "cycle_status": "Closed for cycle", "next_cycle_expected": "more than a year before the start date", "citizenship": "U.S. citizens" } },
+    { "slug": "nsa-stokes-scholarship", "checkedOn": "2026-12-27", "set": { "deadline": null, "deadline_note": "Closed", "cycle_status": "Closed for cycle", "next_cycle_expected": "in September 2027", "citizenship": "U.S. citizens" } }
+  ],
+  "hidden": [],
+  "additions": []
+}

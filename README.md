@@ -9,3 +9,7 @@ Run `node validate.mjs` before every change. The website ignores entries that br
 ## content.json
 
 Deadlines, events, clubs, grants, training, and exam advice for the rest of the site. Claude reviews it on the 1st and 15th of each month. Run `node validate-content.mjs` before every change. If a section is missing or broken, the website shows the copy that shipped with it.
+
+## listings.json
+
+Corrections, additions, and hidden entries for the opportunities directory and Student jobs, laid over the website's database. The current public list is at https://pathway67.lovable.app/listings.txt. A listing checked later in the database wins over an entry here. Run `node validate-listings.mjs` before every change.
