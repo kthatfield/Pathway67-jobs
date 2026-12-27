@@ -190,6 +190,13 @@
       "who": "Paid job training plus college classes, through partner employers",
       "status": "Being restarted. Contact the college.",
       "url": "https://www.polk.edu/news/polk-state-college-announces-cybersecurity-registered-apprenticeship-program-in-partnership-with-florida-department-of-education/"
+    },
+    {
+      "name": "Florida apprenticeship finder",
+      "org": "Apprentice Florida, all counties",
+      "who": "Anyone looking for a registered apprenticeship near home, in tech or another field. Each program sets its own age and school rules.",
+      "status": "Search by location any time",
+      "url": "https://apprenticeflorida.com/resources/"
     }
   ],
   "countyPrograms": {
