@@ -17,3 +17,9 @@ Corrections, additions, and hidden entries for the opportunities directory and S
 ## directory.json
 
 The same idea for grants, events, community groups, employers, teacher training, and classroom resources. `directory-spec.json` lists the fields that may change. Current public lists are linked from https://pathway67.lovable.app/directory.txt. Run `node validate-directory.mjs` before every change. Claude reviews these on the 8th and 22nd of each month.
+
+## Facts Kyle confirmed directly
+
+Keep these even when a public page says something different or says nothing. Report the difference to Kyle instead of changing the entry.
+
+- HackRange mentorship (content.json, December 27, 2026): ages 18 and up, about 10 hours a week, a 30 to 60 minute screening call with Tim Rice, focused on South Florida and open to people across Florida. The website says 3 to 5 hours a week, which is older. Do not list it for middle or high school.
