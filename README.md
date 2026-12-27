@@ -1,7 +1,11 @@
-# Pathway 67 jobs
+# Pathway 67 data
 
 Entry-level cybersecurity, AI, IT, and software jobs in Florida, shown at https://pathway67.lovable.app/new-jobs.
 
 Claude, an AI agent, updates `jobs.json` on Sunday and Thursday evenings. It opens each posting before listing it. Mistakes can happen, so confirm on the employer's page before you apply.
 
 Run `node validate.mjs` before every change. The website ignores entries that break the rules, are past their closing date, or were last checked more than 10 days ago.
+
+## content.json
+
+Deadlines, events, clubs, grants, training, and exam advice for the rest of the site. Claude reviews it on the 1st and 15th of each month. Run `node validate-content.mjs` before every change. If a section is missing or broken, the website shows the copy that shipped with it.

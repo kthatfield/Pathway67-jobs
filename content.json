@@ -1,0 +1,1118 @@
+{
+  "version": 1,
+  "checkedOn": "2026-12-27",
+  "openings": [
+    {
+      "id": "td-synnex",
+      "name": "TD SYNNEX technical internship, summer 2027",
+      "org": "TD SYNNEX",
+      "who": "College juniors and up in a technology major",
+      "level": "College",
+      "where": "Clearwater, or offices in South Carolina and Arizona",
+      "pay": "Pay not posted",
+      "citizenship": "Must be allowed to work in the U.S. without sponsorship",
+      "closes": "2027-01-03",
+      "closesNote": "11:59 PM",
+      "tip": "Tracks include IT, cloud, and AI. You would be in the office three days a week.",
+      "url": "https://synnex.wd5.myworkdayjobs.com/en-US/tdsynnexcareers/job/Summer-2027-Internship-Program---Technical--Applied-Innovation-Track----Information-Technology---Supply-Chain---Systems-and-Cloud---Artificial-Intelligence_R56571",
+      "florida": true
+    },
+    {
+      "id": "doe-suli-cci",
+      "name": "Energy Department lab internships (SULI and CCI), summer 2027",
+      "org": "U.S. Department of Energy",
+      "who": "College and community college students, and some recent graduates",
+      "level": "College",
+      "where": "National labs across the country",
+      "pay": "Paid stipend",
+      "citizenship": "U.S. citizens and permanent residents",
+      "closes": "2027-01-06",
+      "closesNote": "5 PM Eastern",
+      "tip": "Two recommendation letters are due by the same deadline. Ask for them today.",
+      "url": "https://science.osti.gov/wdts/suli"
+    },
+    {
+      "id": "gwc-pathways",
+      "name": "Girls Who Code Pathways, spring 2027",
+      "org": "Girls Who Code",
+      "who": "Girls and non-binary students in grades 9 to 12",
+      "level": "High school",
+      "where": "Online",
+      "pay": "Free to join, not paid",
+      "citizenship": "No citizenship rule",
+      "closes": "2027-01-06",
+      "tip": "It runs March 1 to April 16 and works from any county.",
+      "url": "https://girlswhocode.com/programs/pathways"
+    },
+    {
+      "id": "afrl-scholars",
+      "name": "AFRL Scholars, summer 2027",
+      "org": "Air Force Research Laboratory",
+      "who": "High school, college, and graduate students, age 16 and up",
+      "level": "High school",
+      "where": "Eglin Air Force Base in Okaloosa County, and other bases",
+      "pay": "Paid stipend that goes up with your school level",
+      "citizenship": "U.S. citizens",
+      "closes": "2027-01-11",
+      "closesNote": "11:59 PM Central",
+      "tip": "One of the few paid federal lab internships in Florida that takes high school students. You need your own ride to the base.",
+      "url": "https://afrlscholars.usra.edu/scholarsprogram/",
+      "florida": true
+    },
+    {
+      "id": "cyberworks",
+      "name": "CyberWorks, February to April 2027",
+      "org": "Cyber Florida at USF",
+      "who": "Adults changing careers, veterans, military spouses, and first responders",
+      "level": "Adults",
+      "where": "Online, Florida residents",
+      "pay": "Free, with a Security+ exam voucher",
+      "citizenship": "Florida residents",
+      "closes": "2027-01-13",
+      "tip": "Finish the free Cisco Introduction to Cybersecurity course first. It is required.",
+      "url": "https://www.cyberflorida.org/cyberworks",
+      "florida": true
+    },
+    {
+      "id": "nih-sip",
+      "name": "NIH Summer Internship Program 2027",
+      "org": "National Institutes of Health",
+      "who": "Students who are 18 by September 30, 2027",
+      "level": "College",
+      "where": "Maryland and other NIH campuses",
+      "pay": "Paid stipend",
+      "citizenship": "U.S. citizens and permanent residents",
+      "closes": "2027-01-26",
+      "closesNote": "noon Eastern",
+      "tip": "Computer science and bioinformatics count. After you apply, email the scientists you want to work with. Housing is not included.",
+      "url": "https://www.training.nih.gov/research-training/pb/sip/"
+    },
+    {
+      "id": "bofa-student-leaders",
+      "name": "Bank of America Student Leaders 2027",
+      "org": "Bank of America",
+      "who": "College students, 18 and up, who will be sophomores in fall 2027",
+      "level": "College",
+      "where": "A nonprofit in your area",
+      "pay": "$18 an hour, or local minimum wage if higher",
+      "citizenship": "Must be allowed to work in the U.S.",
+      "closes": "2027-02-15",
+      "closesNote": "11:59 PM Eastern",
+      "tip": "This used to be for high school students. Older lists are wrong. You need a 3.0 GPA.",
+      "url": "https://about.bankofamerica.com/en/making-an-impact/student-leaders-program-faq"
+    },
+    {
+      "id": "nasa-ostem",
+      "name": "NASA internships, summer 2027",
+      "org": "NASA",
+      "who": "College students and graduating seniors who are 18 by the start date",
+      "level": "College",
+      "where": "Kennedy Space Center in Brevard County, and other NASA centers",
+      "pay": "Most interns get a paid stipend",
+      "citizenship": "U.S. citizens",
+      "closes": "2027-03-01",
+      "closesNote": "11:59 PM Eastern",
+      "tip": "You need a 3.0 GPA. Mentors pick from your online profile, so describe your projects in detail.",
+      "url": "https://www.nasa.gov/learning-resources/internship-programs/",
+      "florida": true
+    },
+    {
+      "id": "jax-youth-at-work",
+      "name": "Mayor's Youth at Work Partnership, summer 2027",
+      "org": "Goodwill North Florida and Kids Hope Alliance",
+      "who": "Jacksonville teens. Check the page for ages.",
+      "level": "High school",
+      "where": "Duval County",
+      "pay": "Check the page",
+      "citizenship": "Check the page",
+      "closes": "2027-04-16",
+      "tip": "Jobs cover many fields. Ask for a technology placement.",
+      "url": "https://goodwillnorthfl.org/mayors-youth-at-work-partnership-myawp/",
+      "florida": true
+    }
+  ],
+  "planAhead": [
+    {
+      "name": "Palm Beach County School District summer internships",
+      "who": "District juniors, seniors, and recent graduates. $15 an hour.",
+      "when": "Opens March 2027",
+      "url": "https://www.palmbeachschools.org/studentsparents/student-internship-and-volunteer-opportunities"
+    },
+    {
+      "name": "NASA internships, fall 2027",
+      "who": "Students who are 18 by the start date",
+      "when": "Closes May 24, 2027",
+      "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+    },
+    {
+      "name": "Navy SEAP lab internships",
+      "who": "High school students, 16 and up, U.S. citizens. Paid.",
+      "when": "Closed for 2027. Usually opens in September.",
+      "url": "https://www.navalsteminterns.us/internships/seap/"
+    },
+    {
+      "name": "NSA Stokes scholarship",
+      "who": "High school seniors who are U.S. citizens",
+      "when": "Closed. Usually opens in September.",
+      "url": "https://www.nsa.gov/Careers/Student-Programs/"
+    },
+    {
+      "name": "FBI Honors Internship",
+      "who": "Full-time college students, U.S. citizens, 3.0 GPA",
+      "when": "Closed for 2027. Applications open more than a year early.",
+      "url": "https://www.fbijobs.gov/students-and-graduates"
+    },
+    {
+      "name": "Army high school and college lab apprenticeships",
+      "who": "Rising juniors and up, 16 and up, U.S. citizens",
+      "when": "2027 dates are not posted",
+      "url": "https://arl.devcom.army.mil/careers/students/"
+    }
+  ],
+  "apprenticeships": [
+    {
+      "name": "Security operations apprentice program (SOCAP)",
+      "org": "Cyber Florida at USF, Hillsborough County",
+      "who": "Current USF students. Paid, with about 10 spots each semester.",
+      "status": "Openings are posted when available",
+      "url": "https://cyberflorida.org/socap/"
+    },
+    {
+      "name": "Cybersecurity support technician apprenticeship",
+      "org": "Paragon Cyber Solutions, Tampa",
+      "who": "Registered with the Florida Department of Education",
+      "status": "Full. You can join the waitlist.",
+      "url": "https://paragoncybersolutions.com/apprenticeship-program/"
+    },
+    {
+      "name": "Cybersecurity registered apprenticeship",
+      "org": "Polk State College, Polk County",
+      "who": "Paid job training plus college classes, through partner employers",
+      "status": "Being restarted. Contact the college.",
+      "url": "https://www.polk.edu/news/polk-state-college-announces-cybersecurity-registered-apprenticeship-program-in-partnership-with-florida-department-of-education/"
+    }
+  ],
+  "countyPrograms": {
+    "hillsborough": [
+      {
+        "name": "Hillsborough County RISE internship",
+        "who": "Juniors and graduating seniors, 16 and up",
+        "note": "Paid. 2027 dates are not posted yet.",
+        "url": "https://hcfl.gov/about-hillsborough/jobs-and-benefits/rise-internship-program"
+      },
+      {
+        "name": "City of Tampa Rising Explorers",
+        "who": "Ages 16 to 19",
+        "note": "City internships. 2027 dates are not posted yet.",
+        "url": "https://www.tampa.gov/news/2026-03/rising-explorers-program-offers-70-city-tampa-internships-187311"
+      },
+      {
+        "name": "Security operations apprentice program (SOCAP)",
+        "who": "Current USF students",
+        "note": "Paid work watching for real cyber threats.",
+        "url": "https://cyberflorida.org/socap/"
+      }
+    ],
+    "pinellas": [
+      {
+        "name": "City of St. Petersburg youth employment",
+        "who": "Ages 14 to 21, depending on the program",
+        "note": "Summer jobs and internships with the city.",
+        "url": "https://www.stpete.org/residents/education___youth_programs/youth_employment.php"
+      }
+    ],
+    "broward": [
+      {
+        "name": "Summer Youth Employment Program 2027",
+        "who": "Ages 16 to 18",
+        "note": "$15 an hour, June 7 to August 3, 2027. Applications are open.",
+        "url": "https://careersourcebroward.com/youth-services/syep"
+      }
+    ],
+    "miami-dade": [
+      {
+        "name": "Miami-Dade schools summer youth internships",
+        "who": "Rising grades 10 to 12, ages 15 to 18",
+        "note": "Paid summer placements.",
+        "url": "https://miami.getmyinterns.org/"
+      },
+      {
+        "name": "Miami Dade College MDC Works",
+        "who": "College students",
+        "note": "The college office that connects students with internships.",
+        "url": "https://www.mdc.edu/mdcworks/"
+      }
+    ],
+    "palm-beach": [
+      {
+        "name": "School district summer internships",
+        "who": "District juniors, seniors, and recent graduates",
+        "note": "$15 an hour. Applications open in March 2027.",
+        "url": "https://www.palmbeachschools.org/studentsparents/student-internship-and-volunteer-opportunities"
+      },
+      {
+        "name": "Palm Beach State College cyber internships",
+        "who": "College students",
+        "note": "Run by the college's cyber defense center.",
+        "url": "https://www.palmbeachstate.edu/cybersecurity/internships.aspx"
+      }
+    ],
+    "leon": [
+      {
+        "name": "Leon County Summer Youth Training Program",
+        "who": "Leon County teens",
+        "note": "2027 details are due in February.",
+        "url": "https://cms.leoncountyfl.gov/Government/Departments/Administration/Volunteer-Services/Summer-Youth-Training-Program"
+      },
+      {
+        "name": "Children's Services Council youth interns",
+        "who": "Leon County teens",
+        "note": "2027 training runs June 7 to 10.",
+        "url": "https://cscleon.org/youthinterns/"
+      },
+      {
+        "name": "Tallahassee Future Leaders Academy",
+        "who": "Tallahassee teens",
+        "note": "Run by the city.",
+        "url": "https://www.talgov.com/neighborhoodservices/tfla"
+      }
+    ],
+    "duval": [
+      {
+        "name": "Mayor's Youth at Work Partnership",
+        "who": "Jacksonville teens",
+        "note": "Apply by April 16, 2027.",
+        "closes": "2027-04-16",
+        "url": "https://goodwillnorthfl.org/mayors-youth-at-work-partnership-myawp/"
+      },
+      {
+        "name": "JEA college internships",
+        "who": "College students",
+        "note": "Paid, 12 weeks, at the city utility.",
+        "url": "https://www.jea.com/about/careers/college_internships"
+      }
+    ],
+    "orange": [
+      {
+        "name": "Summer Youth Program",
+        "who": "Ages 14 to 19",
+        "note": "Paid tracks. 2027 details are due in spring.",
+        "url": "https://www.careersourcecentralflorida.com/career-seekers/young-adults/summer-youth-program/"
+      },
+      {
+        "name": "Orlando Utilities Commission internships",
+        "who": "College students",
+        "note": "Internships at the public utility.",
+        "url": "https://www.ouc.com/about/careers/internships/"
+      }
+    ],
+    "okaloosa": [
+      {
+        "name": "AFRL Scholars at Eglin Air Force Base",
+        "who": "Age 16 and up, U.S. citizens",
+        "note": "Paid. Apply by January 11, 2027.",
+        "closes": "2027-01-11",
+        "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/eglin/"
+      }
+    ],
+    "walton": [
+      {
+        "name": "AFRL Scholars at Eglin Air Force Base",
+        "who": "Age 16 and up, U.S. citizens",
+        "note": "Next door in Okaloosa County. Apply by January 11, 2027.",
+        "closes": "2027-01-11",
+        "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/eglin/"
+      }
+    ],
+    "brevard": [
+      {
+        "name": "NASA internships at Kennedy Space Center",
+        "who": "18 and up, 3.0 GPA, U.S. citizens",
+        "note": "Apply by March 1, 2027.",
+        "closes": "2027-03-01",
+        "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+      },
+      {
+        "name": "L3Harris internships in Melbourne",
+        "who": "College students",
+        "note": "Software and engineering internships are posted here.",
+        "url": "https://careers.l3harris.com/en/employment/melbourne-florida-united-states-new-grads-and-interns-jobs/4832/62721/6252001-4155751-4148826-4163971/4"
+      }
+    ],
+    "alachua": [
+      {
+        "name": "Gainesville Regional Utilities internships",
+        "who": "College students",
+        "note": "Internships at the city utility.",
+        "url": "https://www.gru.com/About-GRU/Content/Internship-Program"
+      }
+    ],
+    "polk": [
+      {
+        "name": "Polk State cybersecurity apprenticeship",
+        "who": "Adults and college students",
+        "note": "Being restarted. Contact the college.",
+        "url": "https://www.polk.edu/news/polk-state-college-announces-cybersecurity-registered-apprenticeship-program-in-partnership-with-florida-department-of-education/"
+      }
+    ]
+  },
+  "nationalGroups": [
+    {
+      "name": "CyberPatriot",
+      "what": "Teams of 2 to 6 students find and fix security problems on practice computers.",
+      "cost": "$175 a team for middle school, $225 for high school. ROTC and other military youth teams are free.",
+      "note": "This season is underway. Ask a teacher or youth leader to coach a team for next fall. This year, teams created before July 15 got a discount.",
+      "stages": [
+        "Middle school",
+        "High school",
+        "Teachers"
+      ],
+      "url": "https://afaconnect.org/programs/cyberpatriot"
+    },
+    {
+      "name": "Girls Who Code Clubs",
+      "what": "Coding clubs for grades 3 to 12, in person or online. No experience needed.",
+      "cost": "Free",
+      "stages": [
+        "Middle school",
+        "High school",
+        "Teachers"
+      ],
+      "url": "https://girlswhocode.com/programs/clubs-program"
+    },
+    {
+      "name": "Technovation",
+      "what": "Teams of 1 to 5 students, ages 8 to 18, build an app that solves a real problem. There is a girls track and a mixed track.",
+      "cost": "Free",
+      "note": "Teams submit in May. Check the site for the exact date.",
+      "stages": [
+        "Middle school",
+        "High school",
+        "Teachers"
+      ],
+      "url": "https://technovationchallenge.org/program-overview/"
+    },
+    {
+      "name": "Hack Club",
+      "what": "Student-run coding clubs for high schoolers. You can start one at your school.",
+      "cost": "Free",
+      "stages": [
+        "High school"
+      ],
+      "url": "https://hackclub.com/clubs"
+    },
+    {
+      "name": "Computer Science Honor Society",
+      "what": "An honor society your high school can start through the Computer Science Teachers Association.",
+      "cost": "$200 for a new school chapter, then $150 a year",
+      "stages": [
+        "High school",
+        "Teachers"
+      ],
+      "url": "https://csteachers.org/cshs/"
+    },
+    {
+      "name": "ISACA student membership",
+      "what": "A professional group for security, audit, and risk. You must be enrolled in a college degree program.",
+      "cost": "$25 a year plus local chapter dues",
+      "note": "Regular membership is $145 a year plus chapter dues.",
+      "stages": [
+        "College"
+      ],
+      "url": "https://www.isaca.org/membership/become-a-member"
+    },
+    {
+      "name": "ISC2 Candidate",
+      "what": "Study help and discounts from the group behind several security certifications. You do not need to pass an exam to join.",
+      "cost": "Free for the first year, then $50 a year",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.isc2.org/candidate"
+    },
+    {
+      "name": "WiCyS (Women in CyberSecurity) student chapters",
+      "what": "Campus groups focused on women in cybersecurity.",
+      "cost": "Check with the chapter",
+      "note": "New chapter applications reopen in spring 2027. The chapter list is being updated.",
+      "stages": [
+        "College"
+      ],
+      "url": "https://www.wicys.org/initiatives/student-chapters/"
+    }
+  ],
+  "localGroups": [
+    {
+      "name": "OWASP Tampa",
+      "place": "Tampa",
+      "counties": [
+        "hillsborough"
+      ],
+      "what": "Lunch talks about keeping apps and websites secure. The last one we found was in August 2026.",
+      "cost": "Free, members or not",
+      "stages": [
+        "High school",
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.meetup.com/owasp-tampa/"
+    },
+    {
+      "name": "OWASP Jacksonville",
+      "place": "Jacksonville and online",
+      "counties": [
+        "duval"
+      ],
+      "what": "Evening talks about app security, including AI.",
+      "cost": "Free, members or not",
+      "stages": [
+        "High school",
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.meetup.com/owasp-jacksonville-chapter/"
+    },
+    {
+      "name": "South Florida ISSA",
+      "place": "Broward, Miami-Dade, and Palm Beach",
+      "counties": [
+        "broward",
+        "miami-dade",
+        "palm-beach"
+      ],
+      "what": "Meets the third Thursday of each month at 6 PM. Students are welcome.",
+      "cost": "Meetings are free",
+      "note": "The November 2026 meeting was online. Check the page before you drive.",
+      "stages": [
+        "High school",
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.meetup.com/south-florida-issa-chapter/"
+    },
+    {
+      "name": "ISACA Central Florida",
+      "place": "Orlando",
+      "counties": [
+        "orange"
+      ],
+      "what": "Security, audit, and risk professionals. Most events are open to nonmembers.",
+      "cost": "Some events are free and some are paid",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://engage.isaca.org/centralfloridachapter/home"
+    },
+    {
+      "name": "WiCyS Florida",
+      "place": "Online and statewide",
+      "what": "The Florida group for women in cybersecurity. Its September 2026 session was free and online.",
+      "cost": "Check each event",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.wicys.org/event/wicys-florida-affiliate-lets-get-ready-for-wicys-2027/"
+    },
+    {
+      "name": "InfraGard Tampa Bay",
+      "place": "Tampa Bay",
+      "counties": [
+        "pinellas",
+        "hillsborough"
+      ],
+      "what": "A partnership between the FBI and people who protect important services. Ages 18 and up, U.S. citizens only, with an FBI records check.",
+      "cost": "No required dues",
+      "stages": [
+        "Working adults"
+      ],
+      "url": "https://www.tampabayinfragard.org/membership/"
+    },
+    {
+      "name": "Hack@UCF",
+      "place": "UCF, Orlando",
+      "counties": [
+        "orange"
+      ],
+      "what": "UCF's cyber defense club. It meets in fall and spring.",
+      "cost": "Check with the club",
+      "stages": [
+        "College"
+      ],
+      "url": "https://hackucf.org/"
+    },
+    {
+      "name": "Whitehatters Computer Security Club",
+      "place": "USF, Tampa",
+      "counties": [
+        "hillsborough"
+      ],
+      "what": "USF's student security club.",
+      "cost": "Check with the club",
+      "stages": [
+        "College"
+      ],
+      "url": "https://bullsconnect.usf.edu/wcsc/home/"
+    },
+    {
+      "name": "UF Student Infosec Team",
+      "place": "UF, Gainesville",
+      "counties": [
+        "alachua"
+      ],
+      "what": "Weekly security club for UF students. The site lists Mondays at 6 PM.",
+      "cost": "Free, with no application",
+      "stages": [
+        "College"
+      ],
+      "url": "https://ufsit.club/"
+    }
+  ],
+  "events": [
+    {
+      "id": "fetc",
+      "name": "FETC",
+      "start": "2027-01-26",
+      "end": "2027-01-29",
+      "place": "Orange County Convention Center, Orlando",
+      "florida": true,
+      "what": "A large education technology conference.",
+      "cost": "The expo hall is free for educators who qualify. Conference passes cost extra.",
+      "age": "For educators",
+      "stages": [
+        "Teachers"
+      ],
+      "url": "https://www.fetc.org/registration2027"
+    },
+    {
+      "id": "bsides-ics",
+      "name": "BSidesICS/OT Tampa",
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "place": "Tampa, venue not posted yet",
+      "florida": true,
+      "what": "Security for power plants, water systems, and factories.",
+      "cost": "See the ticket page",
+      "age": "No age rule is posted. If you are under 18, ask before you buy a ticket.",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://bsidesics.org/"
+    },
+    {
+      "id": "emerge",
+      "name": "eMerge Americas",
+      "start": "2027-03-03",
+      "end": "2027-03-04",
+      "place": "Miami Beach Convention Center",
+      "florida": true,
+      "what": "Startups, investors, and new technology. Extra sessions run March 1 and 2.",
+      "cost": "$449 plus tax. No student price is posted.",
+      "age": "Under 18 must be with an adult the whole time",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://emergeamericas.com/register/"
+    },
+    {
+      "id": "nice-k12",
+      "name": "NICE K12 Cybersecurity Education Conference",
+      "start": "2027-03-07",
+      "end": "2027-03-09",
+      "place": "New Orleans, Louisiana",
+      "florida": false,
+      "what": "For people who teach cybersecurity or guide students toward it.",
+      "cost": "$400 through January 15, then $450",
+      "age": "For educators",
+      "stages": [
+        "Teachers"
+      ],
+      "url": "https://www.k12cybersecurityconference.org/register"
+    },
+    {
+      "id": "wicys",
+      "name": "WiCyS 2027",
+      "start": "2027-03-17",
+      "end": "2027-03-19",
+      "place": "Aurora, Colorado",
+      "florida": false,
+      "what": "The national Women in CyberSecurity conference.",
+      "cost": "Student members have their own ticket type",
+      "age": "No age rule is posted. If you are under 18, ask before you buy a ticket.",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.wicys.org/events/wicys-2027/"
+    },
+    {
+      "id": "cyberbay",
+      "name": "CyberBay Summit",
+      "start": "2027-03-22",
+      "end": "2027-03-24",
+      "place": "JW Marriott Tampa Water Street, Tampa",
+      "florida": true,
+      "what": "Tampa Bay's cybersecurity summit. The first day is workshops.",
+      "cost": "One price for everyone, with no student discount",
+      "age": "No age rule is posted. If you are under 18, ask before you buy a ticket.",
+      "stages": [
+        "College",
+        "Working adults",
+        "Teachers"
+      ],
+      "url": "https://cyberbay.org/summit/"
+    },
+    {
+      "id": "bsides-tampa",
+      "name": "BSides Tampa",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "place": "USF Marshall Student Center, Tampa",
+      "florida": true,
+      "what": "A friendly, volunteer-run security conference. This is a good first one.",
+      "cost": "$30 for students and educators, $45 for everyone else. You can email them to ask about free tickets for a class.",
+      "age": "K-12 students can buy the student ticket. Go with a parent or teacher.",
+      "stages": [
+        "High school",
+        "College",
+        "Working adults",
+        "Teachers"
+      ],
+      "url": "https://bsidestampa.net/tickets"
+    },
+    {
+      "id": "sof-week",
+      "name": "SOF Week",
+      "start": "2027-05-03",
+      "end": "2027-05-06",
+      "place": "Tampa",
+      "florida": true,
+      "what": "Military special operations and the companies that supply them.",
+      "cost": "$125 for full-time students. Free for military and government.",
+      "age": "18 and up only",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://sofweek.org/registration/"
+    },
+    {
+      "id": "hackmiami",
+      "name": "HackMiami XIV with Ekoparty",
+      "start": "2027-05-14",
+      "end": "2027-05-15",
+      "place": "Broward County Convention Center, Fort Lauderdale",
+      "florida": true,
+      "what": "Hacker conference. Paid training runs May 10 to 13 in Sunny Isles Beach.",
+      "cost": "See the ticket page. 20% off through December 31, 2026.",
+      "age": "No age rule is posted. If you are under 18, ask before you buy a ticket.",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://hackmiami.com/"
+    },
+    {
+      "id": "defcon",
+      "name": "DEF CON 35",
+      "start": "2027-08-05",
+      "end": "2027-08-08",
+      "place": "Las Vegas, Nevada",
+      "florida": false,
+      "what": "The best-known hacker conference in the world.",
+      "cost": "The 2027 price is not posted yet",
+      "age": "Under 18 should be with a parent or guardian the whole time",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://defcon.org/"
+    },
+    {
+      "id": "nice",
+      "name": "NICE Conference and Expo",
+      "start": "2027-12-07",
+      "end": "2027-12-09",
+      "place": "Salt Lake City, Utah",
+      "florida": false,
+      "what": "Cybersecurity teaching, training, and hiring.",
+      "cost": "Not posted yet",
+      "age": "For educators and professionals",
+      "stages": [
+        "Working adults",
+        "Teachers"
+      ],
+      "url": "https://niceconference.org/"
+    }
+  ],
+  "dueDates": [
+    {
+      "date": "2026-12-31",
+      "what": "Send a talk idea to BSides Tampa, by 5 PM Eastern",
+      "stages": [
+        "College",
+        "Working adults",
+        "Teachers"
+      ],
+      "url": "https://bsidestampa.net/speak"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Last day to take the ISC2 CC exam with a free code you already have",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://www.isc2.org/landing/1mcc"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "HackMiami 20% ticket discount ends",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://hackmiami.com/"
+    },
+    {
+      "date": "2027-01-15",
+      "what": "NICE K12 conference early price of $400 ends",
+      "stages": [
+        "Teachers"
+      ],
+      "url": "https://www.k12cybersecurityconference.org/register"
+    },
+    {
+      "date": "2027-02-28",
+      "what": "Send a talk idea to HackMiami",
+      "stages": [
+        "College",
+        "Working adults"
+      ],
+      "url": "https://hackmiami.com/"
+    },
+    {
+      "date": "2027-03-22",
+      "what": "SOF Week early price ends for schools and companies",
+      "stages": [
+        "Working adults"
+      ],
+      "url": "https://sofweek.org/registration/"
+    }
+  ],
+  "grants": [
+    {
+      "name": "AIAA Classroom Grants",
+      "amount": "Amount not confirmed",
+      "who": "K-12 teachers with a free AIAA educator membership",
+      "audience": [
+        "Teachers"
+      ],
+      "due": [
+        "2027-01-11"
+      ],
+      "know": "For aerospace and STEM projects. Join as an educator member first.",
+      "url": "https://www.aiaa.org/ClassroomGrants/"
+    },
+    {
+      "name": "Fund for Teachers",
+      "amount": "Up to $5,000, or $10,000 for a team",
+      "who": "Full-time PreK-12 teachers with three years of experience",
+      "audience": [
+        "Teachers"
+      ],
+      "due": [
+        "2027-01-21"
+      ],
+      "dueNote": "5 PM Central",
+      "know": "Pays for summer learning you design yourself, such as cyber or AI training. You must write it yourself, without AI.",
+      "url": "https://fundforteachers.org/grants/"
+    },
+    {
+      "name": "NEA Foundation grants",
+      "amount": "Up to $5,000",
+      "who": "Active NEA members",
+      "audience": [
+        "Teachers",
+        "Colleges"
+      ],
+      "due": [
+        "2027-02-18"
+      ],
+      "dueNote": "register by February 16 at noon Eastern",
+      "know": "Two programs share these dates. Envision Equity funds classroom projects. Learning and Leadership funds training, including for public college staff.",
+      "url": "https://www.neafoundation.org/educator-grants-and-fellowships/"
+    },
+    {
+      "name": "Toshiba grants for grades 6 to 12",
+      "amount": "Up to $5,000",
+      "who": "Teachers in grades 6 to 12. The money goes to the school.",
+      "audience": [
+        "Teachers"
+      ],
+      "due": [
+        "2027-03-01",
+        "2027-06-01",
+        "2027-09-01",
+        "2027-12-01"
+      ],
+      "know": "For hands-on STEM projects during class. It does not pay for clubs, summer projects, or requests for only computers.",
+      "url": "https://toshiba.com/taf/612-2/"
+    },
+    {
+      "name": "AP Participant Grants",
+      "amount": "Tuition for an AP Summer Institute",
+      "who": "Teachers new to an AP course in 2027-28, or teaching one that is being revised",
+      "audience": [
+        "Teachers"
+      ],
+      "due": [
+        "2027-06-30"
+      ],
+      "opens": "2027-03-01",
+      "dueNote": "or when the grants run out",
+      "know": "You qualify only if your school, district, or state is not paying for your training. Travel is not covered.",
+      "url": "https://apcentral.collegeboard.org/professional-learning/ap-summer-institutes/participant-grants"
+    },
+    {
+      "name": "McCarthey Dressman grants",
+      "amount": "Up to $10,000 a year for two years",
+      "who": "Educators who work with students from low-income homes",
+      "audience": [
+        "Teachers"
+      ],
+      "due": [
+        "2027-04-15"
+      ],
+      "opens": "2027-01-15",
+      "dueNote": "closes early after 200 applications",
+      "know": "Start in January. You need at least three letters, and one should come from your principal.",
+      "url": "https://mccartheydressman.org/academic-enrichment-grants/"
+    },
+    {
+      "name": "Toshiba larger grants",
+      "amount": "More than $5,000",
+      "who": "Teachers in grades 6 to 12. The money goes to the school.",
+      "audience": [
+        "Teachers",
+        "Schools and districts"
+      ],
+      "due": [
+        "2027-05-01",
+        "2027-11-01"
+      ],
+      "know": "The same rules as the smaller grant, for bigger projects.",
+      "url": "https://toshiba.com/taf/612-2/"
+    },
+    {
+      "name": "CYBER.ORG EdCon travel grants",
+      "amount": "$800 for travel or registration",
+      "who": "K-12 cybersecurity teachers",
+      "audience": [
+        "Teachers"
+      ],
+      "due": [
+        "2027-05-21"
+      ],
+      "dueNote": "last day to register, and grants may run out sooner",
+      "know": "For the teacher conference in New Orleans, June 22 to 24, 2027.",
+      "url": "https://cyber.org/EdCon"
+    },
+    {
+      "name": "Advanced Technological Education (NSF)",
+      "amount": "Depends on the project",
+      "who": "Colleges, with two-year college faculty in leading roles",
+      "audience": [
+        "Colleges"
+      ],
+      "due": [
+        "2027-10-07"
+      ],
+      "dueNote": "5 PM local time",
+      "know": "For technician programs, including cybersecurity. Start months ahead and check NSF for changes.",
+      "url": "https://www.nsf.gov/funding/opportunities/ate-advanced-technological-education"
+    },
+    {
+      "name": "Air and Space Forces Association educator grants",
+      "amount": "$600",
+      "who": "K-12 teachers with aerospace or STEM projects",
+      "audience": [
+        "Teachers"
+      ],
+      "due": [
+        "2027-12-15"
+      ],
+      "opens": "2027-09-01",
+      "know": "Apply online each fall. Winners hear in February.",
+      "url": "https://www.afa.org/grants-for-education/"
+    }
+  ],
+  "throughDistrict": [
+    {
+      "name": "Florida computer science teacher bonus",
+      "detail": "$1,000 a year with a computer science certificate, or $500 with a matching industry certification, for up to three years. You must teach a listed course and meet the state's rating rule. Your district reports you, and the state must fund it each year.",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/1007.2616",
+      "audience": [
+        "Teachers",
+        "Schools and districts"
+      ]
+    },
+    {
+      "name": "Computer Science Teacher Certification Grant",
+      "detail": "Pays districts to help teachers get certified in computer science. Ask your district if it takes part.",
+      "url": "https://www.fldoe.org/academics/standards/subject-areas/computer-science/funding.stml",
+      "audience": [
+        "Teachers",
+        "Schools and districts"
+      ]
+    },
+    {
+      "name": "State career education grants",
+      "detail": "Perkins, the Workforce Development Capitalization Incentive Grant, and Pathways to Career Opportunities. Agencies such as districts and colleges apply, and each has its own dates.",
+      "url": "https://www.fldoe.org/academics/career-adult-edu/funding-opportunities/2026-2027-funding-opportunities/",
+      "audience": [
+        "Schools and districts",
+        "Colleges"
+      ]
+    }
+  ],
+  "notOpen": [
+    {
+      "name": "FPL Classroom Makeover",
+      "detail": "$50,000 each for up to ten schools in FPL's service area. This round closed December 11, 2026. Your school must be Title I or have at least 40% economically disadvantaged students. Look again next fall.",
+      "url": "https://www.fpl.com/community/community-classroom-makeover-grants.html",
+      "audience": [
+        "Schools and districts"
+      ]
+    },
+    {
+      "name": "State and Local Cybersecurity Grant Program",
+      "detail": "We found no new federal funding round.",
+      "url": "https://www.cisa.gov/cybergrants/slcgp",
+      "audience": [
+        "Schools and districts"
+      ]
+    },
+    {
+      "name": "Schools and Libraries Cybersecurity Pilot",
+      "detail": "Only schools already chosen can take part.",
+      "url": "https://www.fcc.gov/cybersecurity-pilot-program",
+      "audience": [
+        "Schools and districts"
+      ]
+    }
+  ],
+  "uwfCourses": [
+    {
+      "name": "CySA+ prep",
+      "start": "2027-02-01",
+      "end": "2027-04-02",
+      "k12Only": true,
+      "note": "Nine weeks. Expects experience"
+    },
+    {
+      "name": "AI program manager prep (EC-Council CAIPM)",
+      "start": "2027-02-01",
+      "end": "2027-04-02",
+      "k12Only": true,
+      "note": "Nine weeks"
+    },
+    {
+      "name": "Security+ prep",
+      "start": "2027-02-08",
+      "end": "2027-04-09",
+      "k12Only": true,
+      "note": "Nine weeks"
+    },
+    {
+      "name": "AI Ready",
+      "start": "2027-03-01",
+      "k12Only": false,
+      "note": "Seven hours, at your own pace"
+    },
+    {
+      "name": "Cyber Ready",
+      "start": "2027-03-01",
+      "k12Only": false,
+      "note": "Seven hours, at your own pace"
+    },
+    {
+      "name": "Applied AI",
+      "start": "2027-03-15",
+      "end": "2027-03-26",
+      "k12Only": false,
+      "note": "Two weeks online"
+    },
+    {
+      "name": "Cyber Defense and Incident Response",
+      "start": "2027-04-05",
+      "end": "2027-04-16",
+      "k12Only": false,
+      "note": "Two weeks online"
+    }
+  ],
+  "firstCerts": [
+    {
+      "name": "CCST Cybersecurity (Cisco)",
+      "who": "High school and beginners",
+      "cost": "$125",
+      "note": "A 50-minute entry exam. It is a gentle first step before Security+.",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html"
+    },
+    {
+      "name": "Certified in Cybersecurity, or CC (ISC2)",
+      "who": "College students and career changers",
+      "cost": "$199, then $50 a year after you pass",
+      "note": "No work experience needed. The free exam program ended in May 2026, so older lists that call it free are out of date.",
+      "url": "https://www.isc2.org/landing/1mcc"
+    },
+    {
+      "name": "A+ (CompTIA)",
+      "who": "People who want help desk and IT support jobs",
+      "cost": "Two exams, about $274 each",
+      "note": "Covers fixing computers, phones, and networks.",
+      "url": "https://www.comptia.org/en-us/testing/exam-vouchers/"
+    },
+    {
+      "name": "Network+ (CompTIA)",
+      "who": "People who want networking jobs",
+      "cost": "About $399",
+      "note": "Use our free study plan before you pay for a course.",
+      "url": "https://www.comptia.org/en-us/testing/exam-vouchers/"
+    },
+    {
+      "name": "Security+ (CompTIA)",
+      "who": "People ready to apply for security jobs",
+      "cost": "About $439",
+      "note": "Widely requested for entry-level security jobs, including government work.",
+      "url": "https://www.comptia.org/en-us/testing/exam-vouchers/"
+    },
+    {
+      "name": "Azure AI Fundamentals (Microsoft)",
+      "who": "Beginners who want to build with AI",
+      "cost": "Check Microsoft's page for the U.S. price",
+      "note": "The exam is now AI-901. Study guides for AI-900 are out of date. It expects some basic Python.",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/"
+    }
+  ],
+  "laterCerts": [
+    {
+      "name": "SecAI+ (CompTIA)",
+      "who": "",
+      "cost": "",
+      "note": "New in February 2026 and about securing AI. CompTIA recommends 3 to 4 years in IT and at least 2 in security first.",
+      "url": "https://www.comptia.org/en-us/certifications/secai/"
+    },
+    {
+      "name": "CISSP (ISC2)",
+      "who": "",
+      "cost": "",
+      "note": "Well respected, but it normally takes five years of paid security work to earn it.",
+      "url": "https://www.isc2.org/certifications/cissp"
+    }
+  ]
+}
