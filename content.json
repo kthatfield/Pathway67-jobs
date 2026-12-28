@@ -549,7 +549,7 @@
       "counties": [
         "hillsborough"
       ],
-      "what": "Lunch talks about keeping apps and websites secure. The last one we found was in August 2026.",
+      "what": "Lunch talks about keeping apps and websites secure. The last one listed was in August 2026.",
       "cost": "Free, members or not",
       "stages": [
         "High school",
@@ -1131,7 +1131,7 @@
     },
     {
       "name": "State and Local Cybersecurity Grant Program",
-      "detail": "We found no new federal funding round.",
+      "detail": "No new federal funding round was found.",
       "url": "https://www.cisa.gov/cybergrants/slcgp",
       "audience": [
         "Schools and districts"
@@ -1221,7 +1221,7 @@
       "name": "Network+ (CompTIA)",
       "who": "People who want networking jobs",
       "cost": "About $399",
-      "note": "Use our free study plan before you pay for a course.",
+      "note": "Use the free study plan on this site before you pay for a course.",
       "url": "https://www.comptia.org/en-us/testing/exam-vouchers/"
     },
     {
