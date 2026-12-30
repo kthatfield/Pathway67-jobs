@@ -101,6 +101,36 @@
       "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool"
     },
     {
+      "id": "cisa-sfs-intern",
+      "name": "CISA cybersecurity internship for Scholarship for Service students, 2027",
+      "org": "Cybersecurity and Infrastructure Security Agency",
+      "who": "Only college students already in Scholarship for Service, or accepted into it",
+      "level": "College",
+      "where": "Pensacola, or 11 other cities across the country",
+      "pay": "$13.28 to $32.85 an hour, before extra pay for your area",
+      "citizenship": "U.S. citizens who can pass a Secret clearance and a drug test",
+      "closes": "2027-01-25",
+      "closesNote": "11:59 PM Eastern",
+      "tip": "Resumes are pulled in batches. The next cutoffs are January 11 and January 25. It starts in May 2027 and lasts at least 10 weeks. Have your signed scholarship agreement ready.",
+      "url": "https://www.usajobs.gov/job/891497900",
+      "florida": true
+    },
+    {
+      "id": "cisa-sfs-postgrad",
+      "name": "CISA cybersecurity jobs for Scholarship for Service graduates",
+      "org": "Cybersecurity and Infrastructure Security Agency",
+      "who": "Only Scholarship for Service students who finished their degree or will within 9 months of applying",
+      "level": "College",
+      "where": "Pensacola, or 11 other cities across the country",
+      "pay": "$34,799 to $99,404 a year, before extra pay for your area",
+      "citizenship": "U.S. citizens",
+      "closes": "2027-01-25",
+      "closesNote": "11:59 PM Eastern",
+      "tip": "Resumes are pulled in batches. The next cutoffs are January 1, January 18, and January 25.",
+      "url": "https://www.usajobs.gov/job/893080300",
+      "florida": true
+    },
+    {
       "id": "nih-sip",
       "name": "NIH Summer Internship Program 2027",
       "org": "National Institutes of Health",
@@ -224,6 +254,12 @@
       "who": "Rising juniors and up, 16 and up, U.S. citizens",
       "when": "2027 dates are not posted",
       "url": "https://arl.devcom.army.mil/careers/students/"
+    },
+    {
+      "name": "CyberAICorps Scholarship for Service",
+      "who": "College students within three years of finishing a cybersecurity degree at a school in the program. It pays $27,000 a year for undergraduates, and you work for the government after you graduate for as long as you had the scholarship.",
+      "when": "Apply through your college. High school students can pick a college that offers it.",
+      "url": "https://sfs.opm.gov/Student/Information"
     }
   ],
   "apprenticeships": [
@@ -683,6 +719,21 @@
     }
   ],
   "events": [
+    {
+      "id": "sfs-job-fair",
+      "name": "Scholarship for Service job fair",
+      "start": "2027-01-06",
+      "end": "2027-01-07",
+      "place": "Washington, D.C.",
+      "florida": false,
+      "what": "Federal agencies, including CISA and NIST, meet students in the CyberAICorps Scholarship for Service program. You must register, so ask your program office how.",
+      "cost": "Ask your program office. The scholarship includes money for job fair travel.",
+      "age": "For college students in the scholarship program",
+      "stages": [
+        "College"
+      ],
+      "url": "https://www.nist.gov/news-events/events/2027/01/cybercorps-scholarship-service-career-fair"
+    },
     {
       "id": "fetc",
       "name": "FETC",
