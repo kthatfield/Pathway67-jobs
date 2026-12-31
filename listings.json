@@ -1,9 +1,396 @@
 {
   "version": 1,
   "corrections": [
-    { "slug": "fbi-honors-internship", "checkedOn": "2026-12-27", "set": { "deadline": null, "deadline_note": "Closed for 2027", "cycle_status": "Closed for cycle", "next_cycle_expected": "more than a year before the start date", "citizenship": "U.S. citizens" } },
-    { "slug": "nsa-stokes-scholarship", "checkedOn": "2026-12-27", "set": { "deadline": null, "deadline_note": "Closed", "cycle_status": "Closed for cycle", "next_cycle_expected": "in September 2027", "citizenship": "U.S. citizens" } }
+    {
+      "slug": "fbi-honors-internship",
+      "checkedOn": "2026-12-27",
+      "set": {
+        "deadline": null,
+        "deadline_note": "Closed for 2027",
+        "cycle_status": "Closed for cycle",
+        "next_cycle_expected": "more than a year before the start date",
+        "citizenship": "U.S. citizens"
+      }
+    },
+    {
+      "slug": "nsa-stokes-scholarship",
+      "checkedOn": "2026-12-27",
+      "set": {
+        "deadline": null,
+        "deadline_note": "Closed",
+        "cycle_status": "Closed for cycle",
+        "next_cycle_expected": "in September 2027",
+        "citizenship": "U.S. citizens"
+      }
+    },
+    {
+      "slug": "inspirit-ai",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "eligibility": "Grades 9 to 12. No coding experience needed. Middle schoolers have a separate program.",
+        "cost_text": "$1,400. Payment plans are available.",
+        "deadline": "2026-12-31",
+        "deadline_note": "Spring 2027 applications close December 31, 2026. Summer cohorts run June to August 2027.",
+        "cycle_status": "Open",
+        "location": "Online",
+        "summary": "A paid online AI program with 25 hours of live classes. Instructors are graduate students from schools like Stanford and MIT. It is not an official Stanford program."
+      }
+    },
+    {
+      "slug": "502-project",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "organization": "The 502 Project",
+        "eligibility": "Students. People under 18 join through a separate link from adults.",
+        "cost_text": "Free",
+        "summary": "A free online community for students in cybersecurity, with mentors, challenges, and events. It is paid for by a $3 million federal award from the National Centers of Academic Excellence in Cybersecurity."
+      }
+    },
+    {
+      "slug": "nsf-reu",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "deadline_note": "Most summer deadlines are January through March. Each site sets its own.",
+        "citizenship": "U.S. citizens, U.S. nationals, and permanent residents",
+        "eligibility": "College students working on an associate or bachelor's degree"
+      }
+    },
+    {
+      "slug": "reu-cs",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "deadline": null,
+        "deadline_note": "Most summer deadlines are January through March. Each site sets its own.",
+        "citizenship": "U.S. citizens, U.S. nationals, and permanent residents",
+        "url": "https://www.nsf.gov/funding/initiatives/reu/students"
+      }
+    },
+    {
+      "slug": "girls-who-code",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "deadline_note": "Clubs run during the school year. Pathways is an online program for high school.",
+        "eligibility": "Clubs are for grades 3 to 12. Pathways is for high school. College and career programs are for ages 18 to 25.",
+        "cost_text": "Free",
+        "url": "https://girlswhocode.com/programs"
+      }
+    },
+    {
+      "slug": "usaco",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Open",
+        "deadline_note": "2027 contests: January 8 to 11, January 29 to February 1, and February 19 to 22. The US Open is March 13.",
+        "url": "https://usaco.org/"
+      }
+    },
+    {
+      "slug": "handshake",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "deadline_note": "Free to join any time. You can sign up without a school, but you will not see jobs posted only for one school.",
+        "url": "https://support.joinhandshake.com/hc/en-us/articles/33030361149463-Creating-an-Account-and-Logging-In-to-Handshake"
+      }
+    },
+    {
+      "slug": "national-cyber-scholarship-competition",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Paused",
+        "deadline_note": "CyberStart America, the main way in, ran from 2020 to 2024 and has ended. No 2027 contest was found.",
+        "summary": "This contest gave scholarships and training to students who did well in CyberStart America. That program has ended."
+      }
+    },
+    {
+      "slug": "picoctf",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "title": "CyLab prime CTF (formerly picoCTF)",
+        "cycle_status": "Open",
+        "deadline_note": "The 2027 contest runs March 10 to 17. Practice is free all year.",
+        "cost_text": "Free",
+        "url": "https://cylabacademy.org/",
+        "summary": "Free cybersecurity challenges and a yearly contest from Carnegie Mellon. It was called picoCTF until 2026."
+      }
+    },
+    {
+      "slug": "comptia-security-plus",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "summary": "A widely requested first security certification. Version 8 is the one CompTIA recommends now. The older version 7 exam (SY0-701) can be taken in English until June 11, 2027.",
+        "deadline_note": "Schedule any time. Check that your study guide matches the version you will take.",
+        "url": "https://www.comptia.org/en-us/certifications/security/"
+      }
+    },
+    {
+      "slug": "questbridge-regular-decision",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Closed for cycle",
+        "deadline": "2026-12-10",
+        "deadline_note": "The form closed December 10, 2026. It was only for National College Match Finalists who did not match. Finalists still owe each college its own forms.",
+        "next_cycle_expected": "November 2027",
+        "url": "https://www.questbridge.org/apply-to-college/programs/national-college-match/apply/dates-and-deadlines"
+      }
+    },
+    {
+      "slug": "army-rotc-hs-scholarship",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Open",
+        "deadline": "2027-03-04",
+        "deadline_note": "Start by March 4, 2027. Documents are due January 18 for the second board and March 8 for the last one.",
+        "cost_text": "Tuition, $1,200 a year for books, and $420 a month during the school year"
+      }
+    },
+    {
+      "slug": "cameron-impact",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Closed for cycle",
+        "next_cycle_expected": "February 1, 2027, for the class of 2028",
+        "deadline": null,
+        "deadline_note": "Opens February 1, 2027. It closes May 1, or sooner if 3,000 people apply.",
+        "citizenship": "U.S. citizens",
+        "eligibility": "High school juniors in the class of 2028 with a 3.7 unweighted GPA",
+        "cost_text": "Full tuition, fees, and books for four years",
+        "url": "https://www.bryancameroneducationfoundation.org/scholarship"
+      }
+    },
+    {
+      "slug": "horatio-alger-cte",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Closed for cycle",
+        "deadline": null,
+        "deadline_note": "Opens March 15, 2027, and closes June 15, 2027.",
+        "next_cycle_expected": "March 15, 2027",
+        "citizenship": "U.S. citizens",
+        "eligibility": "Under 35, with a household income of $100,000 or less",
+        "cost_text": "300 awards of $2,500"
+      }
+    },
+    {
+      "slug": "careersource-nefl-youth-services",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Rolling"
+      }
+    },
+    {
+      "slug": "cism",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "deadline_note": "Schedule any time in the six months after you register.",
+        "eligibility": "Needs 5 years of experience in security management",
+        "cost_text": "$760, or $575 for ISACA members"
+      }
+    },
+    {
+      "slug": "usna-cyber-operations",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "deadline_note": "Requires a nomination and the admissions cycle",
+        "url": "https://www.usna.edu/Academics/Majors-and-Courses/Majors/Cyber-Operations.php"
+      }
+    },
+    {
+      "slug": "polk-state-cyber-apprenticeship",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Not yet posted",
+        "deadline_note": "Announced September 16, 2026. How to apply is not posted. Call (863) 297-1004.",
+        "url": "https://www.polk.edu/news/polk-state-college-announces-cybersecurity-registered-apprenticeship-program-in-partnership-with-florida-department-of-education/"
+      }
+    },
+    {
+      "slug": "onward-to-opportunity",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "eligibility": "Service members leaving within 6 months, veterans with 180 days of active duty, Guard and Reserve members, and military spouses",
+        "cost_text": "Free training. One exam is paid for if you are leaving active duty or are an unemployed veteran or spouse.",
+        "url": "https://ivmf.syracuse.edu/programs/o2o"
+      }
+    },
+    {
+      "slug": "threatlocker-cyber-hero-intern",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "title": "ThreatLocker Junior Cyber Hero Intern",
+        "location": "Orlando, in person",
+        "url": "https://www.threatlocker.com/company/careers"
+      }
+    },
+    {
+      "slug": "cyber-org",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "url": "https://cyber.org/",
+        "eligibility": "K-12 teachers and their students"
+      }
+    },
+    {
+      "slug": "ccdc",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "deadline_note": "2027 dates are not posted yet. The 2026 Southeast regional was in March.",
+        "url": "https://www.nationalccdc.org/regionals.html"
+      }
+    },
+    {
+      "slug": "rsi",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Closed for cycle",
+        "deadline": null,
+        "deadline_note": "Applications for 2027 are closed.",
+        "next_cycle_expected": "fall 2027",
+        "citizenship": "U.S. citizens and permanent residents",
+        "eligibility": "High school juniors. Seniors cannot apply.",
+        "url": "https://www.cee.org/programs/apply-rsi"
+      }
+    },
+    {
+      "slug": "ai4all",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "title": "AI4ALL Ignite",
+        "cycle_status": "Paused",
+        "deadline": null,
+        "deadline_note": "AI4ALL says that Ignite will not run in 2027.",
+        "eligibility": "College students",
+        "url": "https://ai-4-all.org/ai4all-ignite/",
+        "summary": "An online AI program for college students. It is paused for 2027."
+      }
+    },
+    {
+      "slug": "pmf",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Discontinued",
+        "deadline": null,
+        "deadline_note": "An executive order ended this program in February 2025.",
+        "url": "https://www.pmf.gov/news-events/termination-of-the-pmf-program/index.html",
+        "summary": "This federal program for graduate students has ended."
+      }
+    },
+    {
+      "slug": "dell-scholars",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Open",
+        "deadline": "2027-01-12",
+        "deadline_note": "Closes January 12, 2027.",
+        "eligibility": "Only seniors graduating from a Texas high school who will attend a four-year college in Texas",
+        "summary": "Florida students cannot use this one. It is only for Texas high school seniors going to a Texas college."
+      }
+    },
+    {
+      "slug": "ge-reagan-scholarship",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Open",
+        "deadline": "2027-01-07",
+        "deadline_note": "Closes January 7, 2027, at 3 PM Eastern.",
+        "citizenship": "U.S. citizens",
+        "eligibility": "High school seniors with a 3.0 GPA",
+        "cost_text": "$10,000 a year, up to $40,000"
+      }
+    },
+    {
+      "slug": "taco-bell-live-mas",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Open",
+        "deadline": "2027-01-05",
+        "deadline_note": "Closes January 5, 2027, at 5 PM Pacific, which is 8 PM Eastern.",
+        "eligibility": "Ages 16 to 26, living in the United States",
+        "min_age": 16,
+        "max_age": 26
+      }
+    },
+    {
+      "slug": "dod-cyber-service-academy",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "title": "Cyber Service Academy scholarship",
+        "cycle_status": "Open",
+        "deadline": "2027-01-31",
+        "deadline_note": "Colleges list January 31, 2027. Some close at noon, so ask your college for its own cutoff.",
+        "citizenship": "U.S. citizens who can get a security clearance",
+        "eligibility": "Age 18 and up, at a college in the program. The GPA rule is 3.2 for undergraduates and 3.5 for graduate students.",
+        "min_age": 18,
+        "pay_text": "$29,000 a year for undergraduates, $34,000 for graduate students",
+        "summary": "Pays tuition, fees, and books, plus money to live on. You work for the Department of War for one year for each year of scholarship.",
+        "url": "https://dod-scholarship.ist.psu.edu/"
+      }
+    },
+    {
+      "slug": "hispanic-scholarship-fund",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Not yet posted",
+        "deadline": null,
+        "deadline_note": "Opens January 5, 2027, and closes February 15, 2027.",
+        "next_cycle_expected": "January 5, 2027",
+        "citizenship": "U.S. citizens, permanent residents, and DACA recipients",
+        "eligibility": "GPA of 3.0 in high school, or 2.5 in college. You must fill out the FAFSA.",
+        "cost_text": "$500 to $5,000",
+        "url": "https://www.hsf.net/scholarship/",
+        "summary": "Scholarships for students going to a four-year college or graduate school full time."
+      }
+    },
+    {
+      "slug": "cosmos",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Not yet posted",
+        "deadline": null,
+        "deadline_note": "Opens January 6, 2027, and closes February 5, 2027.",
+        "next_cycle_expected": "January 6, 2027",
+        "eligibility": "Made for California high school students. Ask before you apply from Florida.",
+        "url": "https://cosmos-ucop.ucdavis.edu/app/main/page/dates-deadlines"
+      }
+    },
+    {
+      "slug": "um-cimas-undergrad-internship",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Open",
+        "deadline": "2027-01-22",
+        "deadline_note": "Closes January 22, 2027.",
+        "min_age": 18,
+        "eligibility": "Current Miami Dade College or Broward College students in a STEM field, or very recent graduates",
+        "citizenship": "Must be allowed to work in the U.S.",
+        "location": "Virginia Key, Miami"
+      }
+    },
+    {
+      "slug": "nasa-ostem-2027",
+      "checkedOn": "2026-12-30",
+      "set": {
+        "cycle_status": "Open",
+        "deadline": "2027-03-01",
+        "deadline_note": "Closes March 1, 2027, at 11:59 PM Eastern.",
+        "citizenship": "U.S. citizens",
+        "min_age": 18,
+        "eligibility": "College students, and high school seniors who are graduating. Age 18 by the start date, with a 3.0 GPA.",
+        "summary": "Paid NASA internships for college students and graduating seniors. Includes Kennedy Space Center in Brevard County.",
+        "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+      }
+    }
   ],
-  "hidden": [],
+  "hidden": [
+    {
+      "slug": "cisa-pathways-internship",
+      "checkedOn": "2026-12-30",
+      "why": "Repeats the main CISA student programs listing and linked to a search that no longer fits."
+    },
+    {
+      "slug": "cisa-pathways-recent-graduates",
+      "checkedOn": "2026-12-30",
+      "why": "Repeats the main CISA student programs listing."
+    }
+  ],
   "additions": []
 }

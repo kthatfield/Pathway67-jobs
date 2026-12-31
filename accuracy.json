@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "audits": [
+    {
+      "month": "2026-12",
+      "date": "2026-12-30",
+      "pool": 164,
+      "by": "Claude, an AI agent",
+      "personReviewed": false,
+      "summary": "Every wrong listing was fixed the same day. Ten of the 11 mistakes were in listings last checked in September, so old listings are now being rechecked first.",
+      "items": [
+        {
+          "slug": "inspirit-ai",
+          "title": "Inspirit AI Scholars",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Listed grades 7 to 12 with coding experience. It is grades 9 to 12, no experience needed, and costs $1,400."
+        },
+        {
+          "slug": "threatlocker-cyber-hero-intern",
+          "title": "ThreatLocker Cyber Hero Intern",
+          "lastChecked": "2026-09-13",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "cyber-org",
+          "title": "CYBER.ORG",
+          "lastChecked": "2026-09-13",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "502-project",
+          "title": "The 502 Project",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Named the wrong funder."
+        },
+        {
+          "slug": "sans-giac",
+          "title": "SANS Institute and GIAC training",
+          "lastChecked": "2026-09-13",
+          "result": "unreachable",
+          "note": "The page for its free course would not open."
+        },
+        {
+          "slug": "nsf-reu",
+          "title": "NSF Research Experiences for Undergraduates",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Said most deadlines are February to April. They are January to March."
+        },
+        {
+          "slug": "nrotc-national-scholarship",
+          "title": "NROTC National Scholarship",
+          "lastChecked": "2026-10-25",
+          "result": "unreachable",
+          "note": "The Navy's page would not open. Another site lists the same January 31 date."
+        },
+        {
+          "slug": "foot-locker-scholar-athletes",
+          "title": "Foot Locker Scholar Athletes",
+          "lastChecked": "2026-10-25",
+          "result": "unreachable",
+          "note": "The listing has no official link."
+        },
+        {
+          "slug": "army-rotc-hs-scholarship",
+          "title": "Army ROTC High School Scholarship",
+          "lastChecked": "2026-10-25",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "onward-to-opportunity",
+          "title": "Onward to Opportunity",
+          "lastChecked": "2026-09-13",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "girls-who-code",
+          "title": "Girls Who Code",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Named a summer program that its page no longer lists."
+        },
+        {
+          "slug": "dod-cyber-apprenticeship",
+          "title": "Department of War cyber apprenticeship",
+          "lastChecked": "2026-09-13",
+          "result": "unreachable",
+          "note": "The official page would not open."
+        },
+        {
+          "slug": "usna-cyber-operations",
+          "title": "Naval Academy cyber operations",
+          "lastChecked": "2026-09-13",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "careersource-nefl-youth-services",
+          "title": "CareerSource Northeast Florida youth services",
+          "lastChecked": "2026-12-22",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "usaco",
+          "title": "USA Computing Olympiad",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Said the schedule was not posted. The first contest is January 8 to 11."
+        },
+        {
+          "slug": "cism",
+          "title": "CISM",
+          "lastChecked": "2026-09-13",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "handshake",
+          "title": "Handshake",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Said you need a school account. You do not."
+        },
+        {
+          "slug": "ccdc",
+          "title": "National Collegiate Cyber Defense Competition",
+          "lastChecked": "2026-09-13",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "nsa-summer-2027-internships",
+          "title": "NSA Summer 2027 Internships",
+          "lastChecked": "2026-10-25",
+          "result": "unreachable",
+          "note": "The official page would not load."
+        },
+        {
+          "slug": "polk-state-cyber-apprenticeship",
+          "title": "Polk State cybersecurity apprenticeship",
+          "lastChecked": "2026-10-25",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "cameron-impact",
+          "title": "Cameron Impact Scholarship",
+          "lastChecked": "2026-10-25",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "horatio-alger-cte",
+          "title": "Horatio Alger career and technical scholarship",
+          "lastChecked": "2026-10-25",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "cybercorps-sfs",
+          "title": "CyberAICorps Scholarship for Service",
+          "lastChecked": "2026-12-22",
+          "result": "right",
+          "note": ""
+        },
+        {
+          "slug": "national-cyber-scholarship-competition",
+          "title": "National Cyber Scholarship Competition",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Told students to qualify through CyberStart America, which has ended."
+        },
+        {
+          "slug": "picoctf",
+          "title": "picoCTF, now CyLab Security Academy",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Said the 2027 dates were only expected. They are posted: March 10 to 17."
+        },
+        {
+          "slug": "comptia-security-plus",
+          "title": "CompTIA Security+",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Named the older exam as the current one. Version 8 is out."
+        },
+        {
+          "slug": "reu-cs",
+          "title": "NSF research sites in computer science",
+          "lastChecked": "2026-09-13",
+          "result": "wrong",
+          "note": "Showed one February 1 deadline. Each site sets its own."
+        },
+        {
+          "slug": "careersource-pinellas-techhire",
+          "title": "Tampa Bay TechHire",
+          "lastChecked": "2026-09-13",
+          "result": "unreachable",
+          "note": "No official page showed whether it is still running."
+        },
+        {
+          "slug": "nsa-stokes-scholarship",
+          "title": "NSA Stokes Educational Scholarship",
+          "lastChecked": "2026-12-27",
+          "result": "unreachable",
+          "note": "The official page would not load."
+        },
+        {
+          "slug": "questbridge-regular-decision",
+          "title": "QuestBridge Regular Decision",
+          "lastChecked": "2026-10-25",
+          "result": "wrong",
+          "note": "Still said open after its December 10 deadline."
+        }
+      ]
+    }
+  ],
+  "fixes": [
+    {
+      "date": "2026-12-30",
+      "title": "Research Science Institute (RSI)",
+      "change": "Showed a January 8 deadline. Applications for 2027 are already closed."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Dell Scholars",
+      "change": "Did not say that it is only for Texas high school seniors."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Cyber Service Academy scholarship",
+      "change": "Did not show that it is open now. Colleges list a January 31 deadline."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "AI4ALL",
+      "change": "Showed a February deadline. The program will not run in 2027."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Presidential Management Fellows",
+      "change": "Showed a yearly application. The program ended in 2025."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "NASA internships, summer 2027",
+      "change": "Showed two different closing dates. NASA's page says March 1, 2027."
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Visitor analytics",
+      "change": "The company that hosts this site was counting visits and clicks, without cookies, while the site said there was no tracking. It was turned off the day it was found."
+    }
+  ]
+}

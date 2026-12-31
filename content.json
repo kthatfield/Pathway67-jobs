@@ -1279,8 +1279,8 @@
       "name": "Security+ (CompTIA)",
       "who": "People ready to apply for security jobs",
       "cost": "About $439",
-      "note": "Widely requested for entry-level security jobs, including government work.",
-      "url": "https://www.comptia.org/en-us/testing/exam-vouchers/"
+      "note": "Widely requested for entry-level security jobs, including government work. Version 8 is the new one. The older version 7 can be taken in English until June 11, 2027, so match your study guide to your exam.",
+      "url": "https://www.comptia.org/en-us/certifications/security/"
     },
     {
       "name": "Azure AI Fundamentals (Microsoft)",
