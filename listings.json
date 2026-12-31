@@ -2796,6 +2796,40 @@
       "statewide": false,
       "national": false,
       "work_type": null
+    },
+    {
+      "slug": "hillsborough-middleton-tech-magnets",
+      "checkedOn": "2026-12-31",
+      "title": "Cybersecurity, game design, and engineering magnets at Middleton High",
+      "organization": "Middleton High School",
+      "summary": "A Tampa magnet school with cybersecurity and computer science, game design, and engineering. Classes include AI, networking, and digital electronics. Its robotics teams compete in FIRST and VEX.",
+      "description": "The class list comes from the school's 2025-26 course sheet. Ask which classes are running this year.",
+      "url": "https://www.hillsboroughschools.org/o/middleton/",
+      "deadline": null,
+      "deadline_note": "Check the district's school choice page for the 2027-28 magnet dates.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "Hillsborough County high school students who apply to the magnet program",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Free public school classes",
+      "location": "Tampa",
+      "type": "program",
+      "track": "cross",
+      "tier": "intro",
+      "audience": [
+        "high_school"
+      ],
+      "format": "in_person",
+      "free": true,
+      "counties": [
+        "hillsborough"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
     }
   ]
 }
