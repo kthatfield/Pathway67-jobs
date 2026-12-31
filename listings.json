@@ -392,5 +392,247 @@
       "why": "Repeats the main CISA student programs listing."
     }
   ],
-  "additions": []
+  "additions": [
+    {
+      "slug": "hernando-high-school-tech-programs",
+      "checkedOn": "2026-12-30",
+      "title": "Hernando County high school tech programs",
+      "organization": "Hernando County School District",
+      "summary": "Hernando High has cybersecurity. Springstead has artificial intelligence. Nature Coast Technical has information technology and digital cinema. Weeki Wachee has game design, digital design, and web business.",
+      "description": null,
+      "url": "https://www.hernandoschools.org/college-career-programs-home",
+      "deadline": null,
+      "deadline_note": "Ask a counselor when course sign-up opens for next year.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "Hernando County high school students",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Free public school classes",
+      "location": "Hernando, Springstead, Nature Coast Technical, and Weeki Wachee high schools",
+      "type": "program",
+      "track": "cross",
+      "tier": "intro",
+      "audience": [
+        "high_school"
+      ],
+      "format": "in_person",
+      "free": true,
+      "counties": [
+        "hernando"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    },
+    {
+      "slug": "charlotte-tech-applied-it",
+      "checkedOn": "2026-12-30",
+      "title": "Applied Information Technology for high schoolers",
+      "organization": "Charlotte Technical College",
+      "summary": "A two-year program that covers computers, web technology, IT systems, and networking. Students earn four high school credits and can work toward CompTIA Tech+.",
+      "description": null,
+      "url": "https://ctc.yourcharlotteschools.net/appliedinformationtechnology",
+      "deadline": null,
+      "deadline_note": "Applications are online in the spring. Tell your counselor when you apply.",
+      "cycle_status": "Not yet posted",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "Grades 9 to 12 with a 2.0 GPA and good attendance and behavior",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Ask the school. The page links to a cost sheet.",
+      "location": "Port Charlotte",
+      "type": "program",
+      "track": "computing",
+      "tier": "intro",
+      "audience": [
+        "high_school"
+      ],
+      "format": "in_person",
+      "free": false,
+      "counties": [
+        "charlotte"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    },
+    {
+      "slug": "withlacoochee-tech-cybersecurity",
+      "checkedOn": "2026-12-30",
+      "title": "Applied Cybersecurity at Withlacoochee Technical College",
+      "organization": "Withlacoochee Technical College",
+      "summary": "A 750-hour program with three days on campus and two days online each week. It covers CompTIA Tech+, Network+, Linux+, and Security+.",
+      "description": null,
+      "url": "https://wtc.citrusschools.org/applied-cybersecurity",
+      "deadline": null,
+      "deadline_note": "Ask the school when sign-up opens.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "The page does not say who can join. Call (352) 726-2430 and ask about high school students.",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Ask the school. The page links to a cost sheet.",
+      "location": "Inverness",
+      "type": "program",
+      "track": "cybersecurity",
+      "tier": "intermediate",
+      "audience": [
+        "high_school",
+        "college"
+      ],
+      "format": "in_person",
+      "free": false,
+      "counties": [
+        "citrus"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    },
+    {
+      "slug": "florida-gateway-cybersecurity",
+      "checkedOn": "2026-12-30",
+      "title": "Cybersecurity degree at Florida Gateway College",
+      "organization": "Florida Gateway College",
+      "summary": "A two-year degree you can take on campus or online. Classes line up with A+, Network+, Security+, and other certifications.",
+      "description": null,
+      "url": "https://www.fgc.edu/academics/programs/stem/cybersecurity-a-s.html",
+      "deadline": null,
+      "deadline_note": "Ask the school when sign-up opens.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "People with a high school diploma who apply to the college",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "College tuition. Ask about financial aid.",
+      "location": "Lake City and online",
+      "type": "program",
+      "track": "cybersecurity",
+      "tier": "intermediate",
+      "audience": [
+        "college"
+      ],
+      "format": "in_person",
+      "free": false,
+      "counties": [
+        "columbia"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    },
+    {
+      "slug": "florida-panhandle-tech-cybersecurity",
+      "checkedOn": "2026-12-30",
+      "title": "Applied Cybersecurity at Florida Panhandle Technical College",
+      "organization": "Florida Panhandle Technical College",
+      "summary": "A 750-hour program that covers servers, security analysis, and safe hacking tests.",
+      "description": null,
+      "url": "https://www.fptc.edu/cybersecurity",
+      "deadline": null,
+      "deadline_note": "Ask the school when sign-up opens.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "Age 16 and up. You must meet some requirements first, so ask what you need.",
+      "min_age": 16,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "$4,210 for Florida residents",
+      "location": "Chipley",
+      "type": "program",
+      "track": "cybersecurity",
+      "tier": "intermediate",
+      "audience": [
+        "high_school",
+        "college"
+      ],
+      "format": "in_person",
+      "free": false,
+      "counties": [
+        "washington"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    },
+    {
+      "slug": "labelle-high-it-digital-design",
+      "checkedOn": "2026-12-30",
+      "title": "Information Technology and Digital Design at LaBelle High School",
+      "organization": "Hendry County School District",
+      "summary": "A career program in information technology and digital design. The school also has a web design academy.",
+      "description": null,
+      "url": "https://lhs.hendry-schools.org/departments/academic-programs/cte-programs",
+      "deadline": null,
+      "deadline_note": "Ask a counselor when course sign-up opens for next year.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "LaBelle High School students",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Free public school classes",
+      "location": "LaBelle",
+      "type": "program",
+      "track": "computing",
+      "tier": "intro",
+      "audience": [
+        "high_school"
+      ],
+      "format": "in_person",
+      "free": true,
+      "counties": [
+        "hendry"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    },
+    {
+      "slug": "suncoast-tech-programming",
+      "checkedOn": "2026-12-30",
+      "title": "Programming and digital design at Suncoast Technical College",
+      "organization": "Suncoast Technical College",
+      "summary": "Full-time programs in software development, digital design, and digital video. Hours range from 900 to 1,200.",
+      "description": null,
+      "url": "https://www.sarasotacountyschools.net/suncoasttechnicalcollege",
+      "deadline": null,
+      "deadline_note": "From the 2025-26 catalog. Call (941) 924-1365 to confirm.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "Adults, and some Sarasota County high school students through dual enrollment. Ask which programs take high schoolers.",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Ask the school. The price depends on the program.",
+      "location": "Sarasota",
+      "type": "program",
+      "track": "computing",
+      "tier": "intro",
+      "audience": [
+        "high_school",
+        "college"
+      ],
+      "format": "in_person",
+      "free": false,
+      "counties": [
+        "sarasota"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    }
+  ]
 }

@@ -23,3 +23,23 @@ The same idea for grants, events, community groups, employers, teacher training,
 Keep these even when a public page says something different or says nothing. Report the difference to Kyle instead of changing the entry.
 
 - HackRange mentorship (content.json, December 27, 2026): ages 18 and up, about 10 hours a week, a 30 to 60 minute screening call with Tim Rice, focused on South Florida and open to people across Florida. The website says 3 to 5 hours a week, which is older. Do not list it for middle or high school.
+
+## accuracy.json
+
+The monthly accuracy check shown at https://pathway67.lovable.app/accuracy. Past results are never edited. Run `node validate-accuracy.mjs` before every change.
+
+How the 30 listings are picked, so that nobody can choose easy ones:
+
+1. Take every slug in the public list at https://pathway67.lovable.app/listings.txt on the day of the check.
+2. For each slug, compute the SHA-256 of `pathway67-audit-YYYY-MM:slug`, using the month of the check.
+3. Sort by that value and take the first 30.
+
+Each one is compared with its official page before anything is fixed. `right` means that no checked fact was wrong. `wrong` means that at least one fact was wrong or out of date. `unreachable` means that no official page opened or answered the question. Mistakes are then fixed in `listings.json`.
+
+## link-report.json
+
+Made every Monday by `check-links.mjs` through GitHub Actions. "Broken" means that the page is gone. Sites that turn away automatic visitors are counted as "blocked," never as broken.
+
+## Reuse
+
+You may reuse these lists with credit under the terms at https://pathway67.lovable.app/open-data.
