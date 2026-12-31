@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "checkedOn": "2026-12-30",
+  "listings": 162,
+  "ok": 146,
+  "blocked": 11,
+  "noLink": 3,
+  "broken": [
+    {
+      "slug": "national-cyber-scholarship-competition",
+      "title": "National Cyber Scholarship Competition (NCSC)",
+      "url": "https://www.nationalcyberscholarship.org"
+    },
+    {
+      "slug": "rotc-scholarships",
+      "title": "ROTC Scholarships (Army / Navy / Air Force)",
+      "url": "https://www.todaysmilitary.com"
+    }
+  ]
+}
