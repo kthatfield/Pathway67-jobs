@@ -633,6 +633,75 @@
       "statewide": false,
       "national": false,
       "work_type": null
+    },
+    {
+      "slug": "martin-county-high-computer-science",
+      "checkedOn": "2026-12-30",
+      "title": "Computer Science Academy at Martin County High School",
+      "organization": "Martin County School District",
+      "summary": "Starts with Computer Foundations Honors, then programming and cybersecurity. Students can work toward CompTIA and Python certifications. The school also teaches AP Computer Science and digital media.",
+      "description": null,
+      "url": "https://www.martinschools.org/o/mchs/page/cteworksatmchs",
+      "deadline": null,
+      "deadline_note": "From the 2026-27 course guide. Ask a counselor when course sign-up opens for next year.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "Martin County High School students, grades 9 to 12",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Free public school classes",
+      "location": "Stuart",
+      "type": "program",
+      "track": "computing",
+      "tier": "intro",
+      "audience": [
+        "high_school"
+      ],
+      "format": "in_person",
+      "free": true,
+      "counties": [
+        "martin"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    },
+    {
+      "slug": "levy-county-game-programming",
+      "checkedOn": "2026-12-30",
+      "title": "Game programming and digital design in Levy County",
+      "organization": "School Board of Levy County",
+      "summary": "Bronson Middle High School has game programming and design. Chiefland Middle High School has digital design.",
+      "description": null,
+      "url": "https://www.levyk12.org/career-and-technical-education",
+      "deadline": null,
+      "deadline_note": "Ask a counselor when course sign-up opens for next year.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "Students at Bronson and Chiefland middle high schools",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Free public school classes",
+      "location": "Bronson and Chiefland",
+      "type": "program",
+      "track": "computing",
+      "tier": "intro",
+      "audience": [
+        "middle_school",
+        "high_school"
+      ],
+      "format": "in_person",
+      "free": true,
+      "counties": [
+        "levy"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
     }
   ]
 }
