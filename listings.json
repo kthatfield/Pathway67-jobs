@@ -2728,6 +2728,74 @@
       "statewide": false,
       "national": false,
       "work_type": null
+    },
+    {
+      "slug": "nassau-yulee-high-ai",
+      "checkedOn": "2026-12-31",
+      "title": "Artificial Intelligence class at Yulee High",
+      "organization": "Yulee High School",
+      "summary": "A career class where students learn AI by building with it. In fall 2026 the class did a hands-on AI hardware lesson from a University of Florida program.",
+      "description": "A Nassau County schools presentation also names cybersecurity and esports at Hilliard Middle-Senior High. It has no date, so ask that school what is running this year.",
+      "url": "https://www.nassau.k12.fl.us/o/yhs/live-feed",
+      "deadline": null,
+      "deadline_note": "Ask a counselor when course sign-up opens. Ask about cybersecurity, digital media, and drone classes too.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "Yulee High students",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Free public school classes",
+      "location": "Yulee",
+      "type": "program",
+      "track": "ai",
+      "tier": "intro",
+      "audience": [
+        "high_school"
+      ],
+      "format": "in_person",
+      "free": true,
+      "counties": [
+        "nassau"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
+    },
+    {
+      "slug": "madison-james-madison-prep-stem",
+      "checkedOn": "2026-12-31",
+      "title": "James Madison Preparatory High School",
+      "organization": "James Madison Preparatory High School",
+      "summary": "A public charter high school in Madison built around science, technology, engineering, and math, with engineering classes. Juniors and seniors can take classes at North Florida College nearby.",
+      "description": "The school's page does not name a computer or coding class. Ask which technology classes are offered this year.",
+      "url": "https://www.jmphs.org/",
+      "deadline": null,
+      "deadline_note": "Call (850) 253-2173 or email school@jmphs.org to ask about openings or a tour.",
+      "cycle_status": "Rolling",
+      "next_cycle_expected": null,
+      "citizenship": "No citizenship rule posted",
+      "eligibility": "High school students. Ask the school who can enroll and whether there is space.",
+      "min_age": null,
+      "max_age": null,
+      "pay_text": null,
+      "cost_text": "Free public charter school",
+      "location": "Madison",
+      "type": "program",
+      "track": "cross",
+      "tier": "intro",
+      "audience": [
+        "high_school"
+      ],
+      "format": "in_person",
+      "free": true,
+      "counties": [
+        "madison"
+      ],
+      "statewide": false,
+      "national": false,
+      "work_type": null
     }
   ]
 }

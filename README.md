@@ -14,7 +14,7 @@ Deadlines, events, clubs, grants, training, and exam advice for the rest of the 
 
 Corrections, additions, and hidden entries for the opportunities directory and Student jobs, laid over the website's database. The current public list is at https://pathway67.lovable.app/listings.txt. A listing checked later in the database wins over an entry here. Run `node validate-listings.mjs` before every change.
 
-Every county should keep at least one local option, because the county map says so. Before closing or hiding the last one for a county, look for a replacement on official pages and tell Kyle if none turns up. As of December 31, 2026, Gilchrist and Glades rest on one job center program each, and Madison and Nassau still need a school tech program. School entries whose note says to ask which classes are running need a yes from the school.
+Every county should keep at least one local option, because the county map says so. Before closing or hiding the last one for a county, look for a replacement on official pages and tell Kyle if none turns up. As of December 31, 2026, Gilchrist and Glades rest on one job center program each and still need a school tech program. Gilchrist is planning cybersecurity classes and phasing out digital design, so ask the district before adding either one. School entries whose note says to ask which classes are running need a yes from the school.
 
 ## directory.json
 
