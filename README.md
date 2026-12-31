@@ -43,3 +43,7 @@ Made every Monday by `check-links.mjs` through GitHub Actions. "Broken" means th
 ## Reuse
 
 You may reuse these lists with credit under the terms at https://pathway67.lovable.app/open-data.
+
+## snapshot/
+
+A copy of the public lists as visitors see them, saved every evening by `snapshot.mjs`. Scheduled checks read these when the website will not open for them. Do not edit these files.
