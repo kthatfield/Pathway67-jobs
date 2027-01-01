@@ -378,6 +378,200 @@
         "summary": "Paid NASA internships for college students and graduating seniors. Includes Kennedy Space Center in Brevard County.",
         "url": "https://www.nasa.gov/learning-resources/internship-programs/"
       }
+    },
+    {
+      "slug": "first-robotics",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "cycle_status": "Open",
+        "deadline_note": "FIRST Tech Challenge teams can sign up through the end of the season in April. FIRST Robotics Competition event sign-up closed November 17, 2026.",
+        "cost_text": "Per team, each season: $350 for FIRST Tech Challenge and $6,500 for FIRST Robotics Competition. Robot parts and some events cost extra."
+      }
+    },
+    {
+      "slug": "first-tech-challenge",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://www.firstinspires.org/programs/ftc/",
+        "deadline": null,
+        "deadline_note": "The season started September 12, 2026. Team sign-up stays open through the end of the season in April. Local events set their own dates.",
+        "cycle_status": "Open",
+        "eligibility": "Ages 12 to 18, grades 7 to 12, on a team.",
+        "cost_text": "$350 per team each season. Robot parts and local event fees cost extra. Team grants may help."
+      }
+    },
+    {
+      "slug": "cogx-isef",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "deadline": null,
+        "deadline_note": "Finals are May 8 to 14, 2027. Each local fair sets its own deadline. Fairs that send students must be held by April 12, 2027.",
+        "location": "Los Angeles, California",
+        "eligibility": "Grades 9 to 12. You must first win a spot at a fair that is part of the Society for Science network."
+      }
+    },
+    {
+      "slug": "hsf-scholarship",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://www.aspirations.org/award-programs/aic-high-school-award",
+        "deadline": null,
+        "deadline_note": "Closed October 27, 2026. That round opened September 1, 2026. The next dates are not posted.",
+        "cycle_status": "Closed for cycle",
+        "next_cycle_expected": null,
+        "eligibility": "Grades 9 to 12, age 13 or older, at a school in the U.S., a listed U.S. territory, or a U.S. military base overseas.",
+        "citizenship": "National awards are for U.S. citizens, permanent residents, and people who meet the substantial presence test.",
+        "summary": "National and regional awards for high school students who are involved in technology. The program says it builds women's leadership and technical skills."
+      }
+    },
+    {
+      "slug": "mit-primes",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://math.mit.edu/research/highschool/primes/apply.html",
+        "deadline": null,
+        "deadline_note": "Closed November 2, 2026. The next dates are not posted.",
+        "cycle_status": "Closed for cycle",
+        "next_cycle_expected": null,
+        "eligibility": "High school sophomores and juniors who live in the United States. Homeschooled students can apply. Students outside Greater Boston, such as in Florida, apply to PRIMES-USA.",
+        "cost_text": "Free",
+        "location": "Online for PRIMES-USA. MIT campus for Greater Boston students.",
+        "summary": "A free, year-long research program in math and bioinformatics with MIT. It stopped taking new computer science students in 2025."
+      }
+    },
+    {
+      "slug": "usf-high-school-cybercamp",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "title": "USF High School Summer Camps (AI and Cybercrime)",
+        "url": "https://www.usf.edu/youth-experiences/summer-programs/usf-high-school-programs.aspx",
+        "deadline_note": "Sign-up for summer 2027 opens February 1, 2027. Camp dates and prices were not on the pages checked.",
+        "cycle_status": "Not yet posted",
+        "next_cycle_expected": "February 1, 2027",
+        "eligibility": "Grades 9 to 12. The AI camp and the cybercrime camp are for grades 10 to 12.",
+        "summary": "USF summer camps for high school students. The list has an AI and machine learning camp and a mock trial camp about cybercrime. CyberCamp is not on the list right now."
+      }
+    },
+    {
+      "slug": "knowbe4-internship",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "deadline_note": "No 2027 dates are posted. You can join the 2027 interest list on the page to be told when it opens.",
+        "cycle_status": "Not yet posted",
+        "next_cycle_expected": null,
+        "pay_text": "Paid. The amount is not posted."
+      }
+    },
+    {
+      "slug": "cissp",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "eligibility": "For experienced workers. It requires 5 years of work experience."
+      }
+    },
+    {
+      "slug": "comptia-cysa-plus",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/",
+        "deadline_note": "The newest exam is CS0-004. It came out June 23, 2026. Make sure your study materials match it.",
+        "eligibility": "CompTIA suggests about 4 years of work as a security or vulnerability analyst."
+      }
+    },
+    {
+      "slug": "cptc",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://cp.tc/compete/",
+        "deadline_note": "Teams form in summer and early fall. Regionals are in October and November. Finals are in January.",
+        "eligibility": "College students. Each team has up to six competitors from one school, plus alternates and a faculty or staff coach."
+      }
+    },
+    {
+      "slug": "cyberseek",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "summary": "A job map and career path tool from NICE, Lightcast, and CompTIA. It shows 514,359 U.S. cybersecurity job listings. Some of its numbers cover May 2024 to April 2025, so they may be out of date."
+      }
+    },
+    {
+      "slug": "isc2-cc",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://www.isc2.org/certifications/cc",
+        "deadline_note": "The free offer closed to new sign-ups on May 20, 2026. Free exam codes had to be used by December 31, 2026.",
+        "cost_text": "$199 for the exam, then $50 a year after you pass.",
+        "eligibility": "Beginners. No work experience is needed."
+      }
+    },
+    {
+      "slug": "microsoft-swe-internship",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://careers.microsoft.com/v2/global/en/universityinternship",
+        "deadline_note": "Microsoft takes applications until the jobs are filled. Most internships are in the summer.",
+        "eligibility": "Full-time college students in a related bachelor's, master's, MBA, or PhD program. You must be at least 16 and go back to school for a full academic term afterward.",
+        "min_age": 16
+      }
+    },
+    {
+      "slug": "mlh-fellowship",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://fellowship.mlh.com/programs/software-engineering",
+        "deadline": null,
+        "deadline_note": "Spring 2027 runs January 25 to April 16. Applications close a few weeks before each start date, so spring may already be closed.",
+        "cycle_status": "Rolling",
+        "eligibility": "Adults who can code in at least one language and give 20 hours a week for 12 weeks. You do not have to be a student.",
+        "pay_text": "A stipend in some programs. The amount is not posted.",
+        "summary": "A 12-week remote program for people who can code. New groups start every few months."
+      }
+    },
+    {
+      "slug": "nsf-grfp",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+        "deadline": null,
+        "deadline_note": "Closed. Deadlines were October 19 to 23, 2026, based on field. Computer science was October 20. The next dates are not posted.",
+        "cycle_status": "Closed for cycle",
+        "next_cycle_expected": null,
+        "eligibility": "College seniors, people with a bachelor's degree who have not started a graduate degree, and first-year graduate students. Second-year graduate students cannot apply.",
+        "citizenship": "U.S. citizens, nationals, or permanent residents",
+        "pay_text": "$37,000 a year for three years, plus $16,000 a year to the school for tuition and fees"
+      }
+    },
+    {
+      "slug": "nvidia-internships",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+        "deadline_note": "Internships run all year and last at least 12 weeks. Each job has its own page.",
+        "eligibility": "College students working on a bachelor's, master's, PhD, or MBA. Freshmen and sophomores can look at the Ignite summer program."
+      }
+    },
+    {
+      "slug": "technovation-girls",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "title": "Technovation Challenge (Technovation Girls)",
+        "url": "https://www.technovation.org/",
+        "cycle_status": "Open",
+        "deadline_note": "Sign-up is open. The final date was not on the pages checked, so look for it when you sign up.",
+        "cost_text": "Free",
+        "eligibility": "Ages 8 to 18, in a team with a mentor. An older page says only girls can submit a project, so read the current rules before you sign up."
+      }
+    },
+    {
+      "slug": "careersource-tampa-bay-apprenticeship",
+      "checkedOn": "2026-12-31",
+      "set": {
+        "url": "https://careersourcetampabay.com/",
+        "deadline_note": "ACE is open. It starts with a short form on the ACE Program page.",
+        "eligibility": "Youth programs: ages 16 to 24, out of school, in Hillsborough or Pinellas County. ACE: ages 18 to 29, in Hillsborough County, with income limits.",
+        "pay_text": "ACE pays $18 an hour during work experience",
+        "summary": "Job training and apprenticeship help. ACE is a paid training program that includes IT and lasts 8 to 10 weeks. ACE is not a registered apprenticeship, but the center can help people find one."
+      }
     }
   ],
   "hidden": [
