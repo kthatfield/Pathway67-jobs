@@ -8,7 +8,7 @@ Run `node validate.mjs` before every change. The website ignores entries that br
 
 ## content.json
 
-Deadlines, events, clubs, grants, training, and exam advice for the rest of the site. Claude reviews it on the 1st and 15th of each month. Run `node validate-content.mjs` before every change. If a section is missing or broken, the website shows the copy that shipped with it.
+Deadlines, events, clubs, grants, training, and exam advice for the rest of the site. `localPlaces` holds colleges, employers, and clubs for the county map and county pages (`kind` is college, employer, or club). Claude reviews it on the 1st and 15th of each month. Run `node validate-content.mjs` before every change. If a section is missing or broken, the website shows the copy that shipped with it.
 
 ## listings.json
 
@@ -49,3 +49,7 @@ You may reuse these lists with credit under the terms at https://pathway67.lovab
 ## snapshot/
 
 A copy of the public lists as visitors see them, saved every evening by `snapshot.mjs`. Scheduled checks read these when the website will not open for them. Do not edit these files.
+
+- County map check (December 31, 2026). `localPlaces` in content.json fills in colleges, employers, and clubs by county. Check a few of its links in each review, and add one or two thin counties each time. An honest empty spot is better than a guess.
+- Still open, as of December 31, 2026: clubs or events for most small counties; employers outside the bigger metros; which computing classes run at branch campuses (Indian River State in Martin and Okeechobee, Valencia in Osceola, Lake-Sumter in Sumter). Pasco-Hernando's Spring Hill campus, Daytona State's Flagler campus, and the College of Central Florida's Levy campus list no computing degree on their own pages, so they are not counted.
+- Exact dates to fill in when posted: CONVERGE Tampa Bay (February 2027), Hack Space Con 2027, UWF camp sign-ups, CareerSource Suncoast and Escambia County summer jobs.

@@ -14,6 +14,7 @@ const S = {
   planAhead: { name: "!", who: "!", when: "!", url: "url" },
   apprenticeships: { name: "!", org: "!", who: "!", status: "!", url: "url" },
   nationalGroups: group, localGroups: group,
+  localPlaces: { name: "!", kind: "place", counties: "counties", city: "!", what: "!", url: "url", stages: "stages?" },
   events: { id: "id", name: "!", start: "d", end: "d", place: "!", florida: "b", what: "!", cost: "!", age: "!", stages: "stages", url: "url" },
   dueDates: { date: "d", what: "!", stages: "stages", url: "url" },
   grants: { name: "!", amount: "!", who: "!", audience: "aud", due: "dates", dueNote: "?", opens: "d?", know: "!", url: "url" },
@@ -42,6 +43,9 @@ function check(where, item, shape) {
     else if (kind === "level") ok = ["High school", "College", "Adults"].includes(v);
     else if (kind === "stages") ok = inList(v, STAGES);
     else if (kind === "aud") ok = inList(v, AUDIENCES);
+    else if (kind === "stages?") ok = v === undefined || inList(v, STAGES);
+    else if (kind === "place") ok = ["college", "employer", "club"].includes(v);
+    else if (kind === "counties") ok = inList(v, COUNTIES) && v.length <= 12;
     else if (kind === "counties?") ok = v === undefined || inList(v, COUNTIES);
     else if (kind === "dates") ok = Array.isArray(v) && v.length > 0 && v.every(real);
     else if (kind === "url") { try { const u = new URL(v); ok = u.protocol === "https:" && !u.username; } catch { ok = false; } }
@@ -54,7 +58,7 @@ if (data.version !== 1) errors.push("version must be 1");
 if (!real(data.checkedOn) || data.checkedOn > today) errors.push("checkedOn is wrong or in the future");
 for (const [name, shape] of Object.entries(S)) {
   if (!Array.isArray(data[name])) { errors.push(`${name}: missing`); continue; }
-  if (data[name].length > 120) errors.push(`${name}: too long`);
+  if (data[name].length > (name === "localPlaces" ? 400 : 120)) errors.push(`${name}: too long`);
   const seen = new Set();
   data[name].forEach((x, i) => {
     check(`${name}[${i}] ${x.name ?? x.what ?? ""}`, x, shape);
@@ -73,6 +77,7 @@ try {
   const old = JSON.parse(execSync("git show HEAD:content.json", { cwd: new URL(".", import.meta.url), stdio: ["ignore", "pipe", "ignore"] }).toString());
   for (const name of Object.keys(S)) {
     if (["dueDates", "uwfCourses", "openings", "events"].includes(name)) continue;
+    if (!Array.isArray(old[name])) continue;
     if (data[name].length < old[name].length * 0.6) errors.push(`${name}: dropped from ${old[name].length} to ${data[name].length}. Restore entries you could not check.`);
   }
   if (Object.keys(data.countyPrograms).length < Object.keys(old.countyPrograms).length * 0.8) errors.push("countyPrograms: too many counties removed");

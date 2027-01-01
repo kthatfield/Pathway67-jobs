@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedOn": "2026-12-27",
+  "checkedOn": "2026-12-31",
   "openings": [
     {
       "id": "td-synnex",
@@ -576,6 +576,17 @@
         "College"
       ],
       "url": "https://www.wicys.org/initiatives/student-chapters/"
+    },
+    {
+      "name": "Civil Air Patrol cadets",
+      "what": "A weekly squadron for flying, leadership, and aerospace. Cadets can earn a cyber badge, and teams can enter CyberPatriot. Florida has squadrons from Pensacola to Key West.",
+      "cost": "$25 to $50 a year, plus uniforms and trips. Help with costs is available.",
+      "note": "Ages 12 to 18 to join as a cadet.",
+      "stages": [
+        "Middle school",
+        "High school"
+      ],
+      "url": "https://local.gocivilairpatrol.com/fl/"
     }
   ],
   "localGroups": [
@@ -1304,6 +1315,643 @@
       "cost": "",
       "note": "Well respected, but it normally takes five years of paid security work to earn it.",
       "url": "https://www.isc2.org/certifications/cissp"
+    }
+  ],
+  "localPlaces": [
+    {
+      "name": "Withlacoochee Technical College",
+      "kind": "college",
+      "counties": [
+        "citrus"
+      ],
+      "city": "Inverness",
+      "what": "Applied Cybersecurity",
+      "url": "https://wtc.citrusschools.org/applied-cybersecurity"
+    },
+    {
+      "name": "Locklin Technical College",
+      "kind": "college",
+      "counties": [
+        "santa-rosa"
+      ],
+      "city": "Milton",
+      "what": "Applied Cybersecurity",
+      "url": "https://www.locklintech.com/page/cybersecurity/"
+    },
+    {
+      "name": "Suncoast Technical College",
+      "kind": "college",
+      "counties": [
+        "sarasota"
+      ],
+      "city": "Sarasota",
+      "what": "Software development, digital design, and digital video",
+      "url": "https://www.sarasotacountyschools.net/suncoasttechnicalcollege"
+    },
+    {
+      "name": "New College of Florida",
+      "kind": "college",
+      "counties": [
+        "sarasota"
+      ],
+      "city": "Sarasota",
+      "what": "A computer science degree, with a class on AI that plays games",
+      "url": "https://www.ncf.edu/programs/computer-science/"
+    },
+    {
+      "name": "Emerald Coast Technical College",
+      "kind": "college",
+      "counties": [
+        "walton"
+      ],
+      "city": "DeFuniak Springs",
+      "what": "Applied Cybersecurity, Applied Information Technology, and Computer Systems",
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3957/Ectc/defdbc6e-f6be-4cda-a85c-78af43250037/2026-2027-ECTC-Student-Handbook-&-Program-Catalog.pdf?disposition=inline"
+    },
+    {
+      "name": "North Florida Technical College",
+      "kind": "college",
+      "counties": [
+        "bradford"
+      ],
+      "city": "Starke",
+      "what": "Information Technology",
+      "url": "https://nftc.bradfordschools.org/student-services"
+    },
+    {
+      "name": "RIVEROAK Technical College",
+      "kind": "college",
+      "counties": [
+        "suwannee"
+      ],
+      "city": "Live Oak",
+      "what": "Applied Cybersecurity, including dual enrollment for high school students",
+      "url": "https://rtc.suwannee.k12.fl.us/o/rtc/page/applied-cybersecurity"
+    },
+    {
+      "name": "Florida Panhandle Technical College",
+      "kind": "college",
+      "counties": [
+        "washington"
+      ],
+      "city": "Chipley",
+      "what": "Applied Cybersecurity",
+      "url": "https://www.fptc.edu/cybersecurity"
+    },
+    {
+      "name": "Osceola Technical College",
+      "kind": "college",
+      "counties": [
+        "osceola"
+      ],
+      "city": "Kissimmee",
+      "what": "Applied Cybersecurity",
+      "url": "https://otech.osceolaschools.net/28903_4"
+    },
+    {
+      "name": "Florida Gateway College",
+      "kind": "college",
+      "counties": [
+        "columbia"
+      ],
+      "city": "Lake City",
+      "what": "A two-year cybersecurity degree, on campus or online",
+      "url": "https://www.fgc.edu/academics/programs/stem/cybersecurity-a-s.html"
+    },
+    {
+      "name": "St. Johns River State College, Orange Park Campus",
+      "kind": "college",
+      "counties": [
+        "clay"
+      ],
+      "city": "Orange Park",
+      "what": "Network systems degree. Most lab classes are on this campus.",
+      "url": "https://www.sjrstate.edu/network_systems"
+    },
+    {
+      "name": "First Coast Technical College",
+      "kind": "college",
+      "counties": [
+        "st-johns"
+      ],
+      "city": "St. Augustine",
+      "what": "Applied Cybersecurity",
+      "url": "https://fctc.edu/programs/cybersecurity/"
+    },
+    {
+      "name": "Wilton Simpson Technical College",
+      "kind": "college",
+      "counties": [
+        "hernando"
+      ],
+      "city": "Brooksville",
+      "what": "Applied Cybersecurity",
+      "url": "https://wstc.hernandoschools.org/applied-cybersecurity"
+    },
+    {
+      "name": "Immokalee Technical College",
+      "kind": "college",
+      "counties": [
+        "collier"
+      ],
+      "city": "Immokalee",
+      "what": "Applied Cybersecurity, plus Computer Systems and Information Technology",
+      "url": "https://itc.collierschools.com/programs/career-programs-at-itech/applied-cybersecurity"
+    },
+    {
+      "name": "Charlotte Technical College",
+      "kind": "college",
+      "counties": [
+        "charlotte"
+      ],
+      "city": "Port Charlotte",
+      "what": "Applied Information Technology for high school students",
+      "url": "https://ctc.yourcharlotteschools.net/appliedinformationtechnology"
+    },
+    {
+      "name": "Aparicio-Levy Technical College",
+      "kind": "college",
+      "counties": [
+        "hillsborough"
+      ],
+      "city": "Tampa",
+      "what": "Applied Cybersecurity",
+      "url": "https://www.hillsboroughschools.org/o/altc/page/cyber-systems-information-technology/"
+    },
+    {
+      "name": "Navy Federal Credit Union",
+      "kind": "employer",
+      "counties": [
+        "escambia"
+      ],
+      "city": "Pensacola",
+      "what": "A credit union with nearly 10,000 workers in Pensacola. It hires interns.",
+      "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/locations-pensacola-fl"
+    },
+    {
+      "name": "Eglin Air Force Base and the Air Force Research Laboratory",
+      "kind": "employer",
+      "counties": [
+        "okaloosa"
+      ],
+      "city": "Eglin Air Force Base",
+      "what": "Research on materials, flight, and electronics. The AFRL Scholars program takes high school and college students.",
+      "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/eglin/"
+    },
+    {
+      "name": "Infotech",
+      "kind": "employer",
+      "counties": [
+        "alachua"
+      ],
+      "city": "Gainesville",
+      "what": "A software company with paid internships.",
+      "url": "https://www.infotechinc.com/student-opportunities/"
+    },
+    {
+      "name": "PGA TOUR",
+      "kind": "employer",
+      "counties": [
+        "st-johns"
+      ],
+      "city": "Ponte Vedra Beach",
+      "what": "Its home office has data technology and golf technology teams.",
+      "url": "https://pgatour.wd5.myworkdayjobs.com/PGATOURExternal/job/PGA-TOUR-Global-Home---Ponte-Vedra-Beach-FL/XMLNAME-2027-PGA-Tour-Summer-Internship-Program_R015374"
+    },
+    {
+      "name": "Brown & Brown",
+      "kind": "employer",
+      "counties": [
+        "volusia"
+      ],
+      "city": "Daytona Beach",
+      "what": "An insurance broker with a paid technology internship.",
+      "url": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Technology-Solutions-Intern_R26_0000003183"
+    },
+    {
+      "name": "Lockheed Martin",
+      "kind": "employer",
+      "counties": [
+        "marion"
+      ],
+      "city": "Ocala",
+      "what": "A factory that builds electronics for aircraft and missile systems. It trains apprentices.",
+      "url": "https://lockheedmartin.com/en-us/careers/locations/ocala-operations.html"
+    },
+    {
+      "name": "FCCI Insurance Group",
+      "kind": "employer",
+      "counties": [
+        "sarasota"
+      ],
+      "city": "Sarasota",
+      "what": "Company headquarters, with information technology jobs and summer internships.",
+      "url": "https://www.fcci-group.com/content/fcci/en/careers.html"
+    },
+    {
+      "name": "UKG",
+      "kind": "employer",
+      "counties": [
+        "broward"
+      ],
+      "city": "Weston and Sunrise",
+      "what": "A workplace software company. Weston is one of its two headquarters.",
+      "url": "https://www.ukg.com/company/careers/featured-locations/weston"
+    },
+    {
+      "name": "Piper Aircraft",
+      "kind": "employer",
+      "counties": [
+        "indian-river"
+      ],
+      "city": "Vero Beach",
+      "what": "Builds airplanes, and hires for avionics, electrical, and software engineering.",
+      "url": "https://www.irecruit-us.com/index.php?OrgID=I20200305&navpg=listings&olnew=1&slnew=3"
+    },
+    {
+      "name": "Jabil",
+      "kind": "employer",
+      "counties": [
+        "pinellas"
+      ],
+      "city": "St. Petersburg",
+      "what": "A global electronics maker with headquarters here.",
+      "url": "https://careers.jabil.com/students-internship-apprenticeship-programs.html"
+    },
+    {
+      "name": "SOFWERX",
+      "kind": "employer",
+      "counties": [
+        "hillsborough"
+      ],
+      "city": "Tampa",
+      "what": "Builds and tests new tools for U.S. Special Operations Command.",
+      "url": "https://sofwerx.org/internships"
+    },
+    {
+      "name": "Civil Air Patrol cadets, Eglin squadron",
+      "kind": "club",
+      "counties": [
+        "okaloosa"
+      ],
+      "city": "Eglin Air Force Base",
+      "what": "Meets Mondays at 6:30 PM on the base, so ask how visitors get in. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-1/eglin-composite-squadron/",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Marianna squadron",
+      "kind": "club",
+      "counties": [
+        "jackson"
+      ],
+      "city": "Marianna",
+      "what": "Meets Saturdays at 8 AM at the Marianna airport. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-1/marianna-composite-squadron/",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Pensacola squadron",
+      "kind": "club",
+      "counties": [
+        "escambia"
+      ],
+      "city": "Pensacola",
+      "what": "Meets Tuesdays at 6 PM at St. Mark's Methodist Church. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-1/pensacola-cadet-squadron/",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Betty McNabb squadron",
+      "kind": "club",
+      "counties": [
+        "bay"
+      ],
+      "city": "Panama City",
+      "what": "Meets Thursdays at 6 PM at AMIkids Academy. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl435",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Saint Augustine squadron",
+      "kind": "club",
+      "counties": [
+        "st-johns"
+      ],
+      "city": "St. Augustine",
+      "what": "Meets Tuesdays at 6:30 PM on Casa Cola Way. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl173",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Lake squadron",
+      "kind": "club",
+      "counties": [
+        "lake"
+      ],
+      "city": "Leesburg",
+      "what": "Meets Tuesdays at 5:30 PM at the Leesburg airport. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl021",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Central Marion squadron",
+      "kind": "club",
+      "counties": [
+        "marion"
+      ],
+      "city": "Ocala",
+      "what": "Meets Mondays at 6 PM. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl467",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Ormond Beach squadron",
+      "kind": "club",
+      "counties": [
+        "volusia"
+      ],
+      "city": "Ormond Beach",
+      "what": "Meets Mondays at 7 PM at the Ormond Beach airport. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-2/ormond-beach-composite-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Flagler squadron",
+      "kind": "club",
+      "counties": [
+        "flagler"
+      ],
+      "city": "Palm Coast",
+      "what": "Meets Tuesdays at 6:30 PM. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-2/flagler-cadet-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Suwannee River squadron",
+      "kind": "club",
+      "counties": [
+        "suwannee",
+        "lafayette"
+      ],
+      "city": "Branford and Mayo",
+      "what": "Meets Tuesdays at 6:30 PM. The first and third are at Lafayette High in Mayo. The second and fourth are at Hatch Park in Branford. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl607",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Hernando County squadron",
+      "kind": "club",
+      "counties": [
+        "hernando"
+      ],
+      "city": "Brooksville",
+      "what": "Cadets meet Tuesdays at 6:30 PM. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-3/hernando-county-composite-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Wesley Chapel squadron",
+      "kind": "club",
+      "counties": [
+        "pasco"
+      ],
+      "city": "Wesley Chapel",
+      "what": "Meets Thursdays at 6:30 PM at the Wiregrass Ranch Sports Complex. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-3/wesley-chapel-cadet-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, 463rd squadron",
+      "kind": "club",
+      "counties": [
+        "osceola"
+      ],
+      "city": "Kissimmee",
+      "what": "Meets Tuesdays at 6:30 PM on Valencia College's Osceola Campus. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl463",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Patrick squadron",
+      "kind": "club",
+      "counties": [
+        "brevard"
+      ],
+      "city": "Satellite Beach",
+      "what": "Meets Wednesdays at 6 PM. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl293",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Seminole squadron",
+      "kind": "club",
+      "counties": [
+        "seminole"
+      ],
+      "city": "Sanford",
+      "what": "Meets Tuesdays at 6:30 PM at the Sanford airport. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl116",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Charlotte County squadron",
+      "kind": "club",
+      "counties": [
+        "charlotte"
+      ],
+      "city": "Punta Gorda",
+      "what": "Cadets meet Mondays at 6:30 PM. The place changes, so check first. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl051",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Venice squadron",
+      "kind": "club",
+      "counties": [
+        "sarasota"
+      ],
+      "city": "Venice",
+      "what": "Meets Tuesdays at 6:30 PM at Student Leadership Academy. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-5/venice-cadet-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Highlands County squadron",
+      "kind": "club",
+      "counties": [
+        "highlands"
+      ],
+      "city": "Sebring",
+      "what": "Cadets meet Tuesdays at 6 PM. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-5/highlands-county-composite-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Naples squadron",
+      "kind": "club",
+      "counties": [
+        "collier"
+      ],
+      "city": "Naples",
+      "what": "Meets Mondays at 6:30 PM at the Naples airport. Get there by 6:15 because the gate locks. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl373",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Stuart squadron",
+      "kind": "club",
+      "counties": [
+        "martin"
+      ],
+      "city": "Stuart",
+      "what": "Meets Tuesdays at 7 PM at Indian River State College on Salerno Road. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-6/stuart-composite-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Indian River squadron",
+      "kind": "club",
+      "counties": [
+        "indian-river"
+      ],
+      "city": "Vero Beach",
+      "what": "Meets Mondays at 6:30 PM at the Vero Beach airport. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-6/indian-river-composite-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Key West squadron",
+      "kind": "club",
+      "counties": [
+        "monroe"
+      ],
+      "city": "Key West",
+      "what": "Meets Thursdays at 6 PM at the American Legion on College Road. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://flwg.cap.gov/locations/group-7/key-west-cadet-squadron",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Civil Air Patrol cadets, Polk County squadron",
+      "kind": "club",
+      "counties": [
+        "polk"
+      ],
+      "city": "Winter Haven",
+      "what": "Meets Thursdays at 6:30 PM. For ages 12 to 18: flying, leadership, and a cyber badge. Dues are $25 to $50 a year, and uniforms and trips can cost more. Ask about help with costs.",
+      "url": "https://local.gocivilairpatrol.com/fl274",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Citrus County robotics teams",
+      "kind": "club",
+      "counties": [
+        "citrus"
+      ],
+      "city": "Citrus County Schools",
+      "what": "The Olympians, Team 9300, compete in FIRST robotics for high school. Four more teams are for grades 4 to 8.",
+      "url": "https://www.citrusschools.org/competitions",
+      "stages": [
+        "Middle school",
+        "High school"
+      ]
+    },
+    {
+      "name": "Tampa Devs",
+      "kind": "club",
+      "counties": [
+        "hillsborough"
+      ],
+      "city": "Tampa",
+      "what": "Free workshops and mentoring for people who write software, or want to. Check the page for the next one.",
+      "url": "https://www.meetup.com/tampadevs/",
+      "stages": [
+        "College",
+        "Working adults"
+      ]
+    },
+    {
+      "name": "CONVERGE Tampa Bay",
+      "kind": "club",
+      "counties": [
+        "hillsborough"
+      ],
+      "city": "Tampa",
+      "what": "A week of technology and health events across Tampa in February 2027, with a hackathon. It is open to the public, and students are invited. The exact days and prices were not in the announcement.",
+      "url": "https://www.prnewswire.com/news-releases/tampa-medical--research-district-announces-converge-tampa-bay-2027-302955921.html",
+      "stages": [
+        "College",
+        "Working adults"
+      ]
     }
   ]
 }
