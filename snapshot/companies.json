@@ -768,24 +768,6 @@
   "needs_check": "yes"
  },
  {
-  "slug": "luminar-orlando",
-  "name": "Luminar Technologies",
-  "description": "Lidar sensors and software for autonomous vehicles.",
-  "official_url": "https://www.luminartech.com",
-  "careers_url": "https://www.luminartech.com/careers",
-  "internship_url": "https://www.luminartech.com/careers",
-  "hq": "Orlando, FL",
-  "fl_presence": "true",
-  "fl_note": "Orlando headquarters and manufacturing",
-  "early_career": "yes",
-  "hires_entry_level": "true",
-  "audience_note": "Engineering internships in Orange County.",
-  "clearance_required": "false",
-  "clearance_typical": "false",
-  "counties": "orange",
-  "last_checked": "2026-09-20"
- },
- {
   "slug": "mandiant",
   "name": "Mandiant (Google Cloud)",
   "description": "Incident response and threat intelligence, now part of Google Cloud.",
