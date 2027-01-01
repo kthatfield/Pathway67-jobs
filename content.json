@@ -295,7 +295,7 @@
   "countyPrograms": {
     "hillsborough": [
       {
-        "name": "Hillsborough County RISE internship",
+        "name": "RISE Internship Program",
         "who": "Juniors and graduating seniors, 16 and up",
         "note": "Paid. 2027 dates are not posted yet.",
         "url": "https://hcfl.gov/about-hillsborough/jobs-and-benefits/rise-internship-program"
@@ -307,7 +307,7 @@
         "url": "https://www.tampa.gov/news/2026-03/rising-explorers-program-offers-70-city-tampa-internships-187311"
       },
       {
-        "name": "Security operations apprentice program (SOCAP)",
+        "name": "SOC Apprentice Program (SOCAP)",
         "who": "Current USF students",
         "note": "Paid work watching for real cyber threats.",
         "url": "https://cyberflorida.org/socap/"
