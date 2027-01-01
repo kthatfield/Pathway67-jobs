@@ -72,6 +72,12 @@ for (const [slug, list] of Object.entries(data.countyPrograms ?? {})) {
   if (!COUNTIES.includes(slug)) errors.push(`not a Florida county: ${slug}`);
   list.forEach((x, i) => check(`countyPrograms.${slug}[${i}]`, x, county));
 }
+for (const [slug, text] of Object.entries(data.countyIntros ?? {})) {
+  if (!COUNTIES.includes(slug)) errors.push(`countyIntros: not a Florida county: ${slug}`);
+  if (typeof text !== "string" || !text.trim() || text.length > 300 || /[<>\u2013\u2014]/.test(text)) errors.push(`countyIntros.${slug}: needs 1 to 300 characters of plain text, with no long dashes`);
+  else if (/\b(no|few|little|rare|almost|thin)\b/i.test(text)) errors.push(`countyIntros.${slug}: lead with what the county has`);
+}
+if (Object.keys(data.countyIntros ?? {}).length < 50) errors.push("countyIntros: keep a line for all 50 counties that have one");
 // A sudden big drop is usually a mistake.
 try {
   const old = JSON.parse(execSync("git show HEAD:content.json", { cwd: new URL(".", import.meta.url), stdio: ["ignore", "pipe", "ignore"] }).toString());
