@@ -48,14 +48,13 @@
   "work_type": "Internship",
   "cycle_status": "Open",
   "deadline": "2027-01-11",
-  "deadline_note": "11:59:59 pm CT 2027-01-11; Eglin AFB site in Okaloosa.",
+  "deadline_note": "Closes January 11, 2027, at 11:59 PM Central. Eglin Air Force Base in Okaloosa County is one of the sites.",
   "citizenship": "U.S. citizen only",
   "pay": "Stipend by site and level",
   "cost": "Stipend by site and level",
   "location": "United States",
   "summary": "Paid summer research for high school students 16+, undergraduates, graduate students, and some educators. Includes the Eglin AFB site in Okaloosa County.",
-  "last_checked": "2026-10-25",
-  "needs_check": "yes"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "afrotc-hs-scholarship",
@@ -106,16 +105,16 @@
   "slug": "amazon-future-engineer",
   "title": "Amazon Future Engineer Scholarship",
   "organization": "Amazon via Scholarship America",
-  "url": "https://scholarshipamerica.org/scholarship/amazonfutureengineer/",
+  "url": "https://www.amazonfutureengineer.com/scholarships",
   "type": "scholarship",
-  "cycle_status": "Not yet posted",
-  "deadline_note": "Tentatively opens about 2026-11-10; expected deadline 2027-01-22. Official page still shows prior cycle.",
-  "citizenship": "U.S. citizen, LPR, or EAD",
-  "cost": "Up to $40,000 last-dollar plus Amazon internship; up to 400 awards",
-  "eligibility": "2.3 GPA; financial need",
-  "summary": "For high school seniors who took a computer science course or assessment. Official page still shows the prior cycle.",
-  "last_checked": "2026-10-25",
-  "needs_check": "yes"
+  "cycle_status": "Open",
+  "deadline": "2027-01-05",
+  "deadline_note": "Closes January 5, 2027. Teacher recommendations are due January 8.",
+  "citizenship": "Must be allowed to work in the U.S.",
+  "cost": "Up to $10,000 a year for four years",
+  "eligibility": "High school seniors with a 2.3 GPA and financial need who plan to earn a bachelor's degree in a listed field",
+  "summary": "A scholarship for high school seniors who took a computer science, engineering, or robotics course. If you have not, you can take an Amazon test instead.",
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "aparicio-levy-applied-cybersecurity",
@@ -255,14 +254,16 @@
   "type": "internship",
   "work_type": "Summer Job",
   "cycle_status": "Not yet posted",
-  "deadline_note": "Applications February 1 to May 15 (year unstated); 2027 not posted.",
+  "deadline_note": "The page lists sign-ups from February 1 to May 15, with no year.",
+  "next_cycle_expected": "February 1",
   "ages": "15 to 24",
   "pay": "Minimum wage, 30 hours per week, 8 to 10 weeks",
   "cost": "Minimum wage, 30 hours per week, 8 to 10 weeks",
+  "eligibility": "Ages 15 to 24, living inside St. Petersburg city limits",
   "location": "Florida",
   "counties": "pinellas",
   "summary": "Paid summer work for ages 15-24 in St. Petersburg.",
-  "last_checked": "2026-10-25"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "bradford-high-information-technology",
@@ -387,15 +388,15 @@
   "type": "internship",
   "work_type": "Summer Job",
   "cycle_status": "Open",
-  "deadline_note": "Applications opened December 1, 2026.",
+  "deadline_note": "Applications opened December 1, 2026. No closing date is posted. You must be free to work June 7 to August 3.",
   "ages": "16 to 18",
-  "pay": "Paid, rate not listed",
-  "cost": "Paid, rate not listed",
-  "eligibility": "Ages 16 to 18",
+  "pay": "$15 an hour",
+  "cost": "$15 an hour",
+  "eligibility": "Broward County residents ages 16 to 18 who can work in the U.S. There is a family income rule.",
   "location": "Broward County, Florida",
   "counties": "broward",
   "summary": "Paid summer jobs for Broward County teens ages 16 to 18.",
-  "last_checked": "2026-12-22"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "careersource-capital-region-leap",
@@ -734,15 +735,15 @@
   "slug": "cia-student-programs",
   "title": "CIA Student Programs",
   "organization": "Central Intelligence Agency",
-  "url": "https://www.cia.gov/careers/",
+  "url": "https://www.cia.gov/careers/student-programs/",
   "type": "internship",
   "work_type": "Internship",
-  "deadline_note": "Apply well in advance - clearance processing is lengthy",
-  "citizenship": "Unknown",
-  "eligibility": "Undergrad / Grad",
+  "cycle_status": "Rolling",
+  "deadline_note": "Send your interest 6 to 12 months before you want to start.",
+  "citizenship": "U.S. citizens who can pass a background investigation",
+  "eligibility": "Full-time college and graduate students. No age rule is posted.",
   "summary": "Paid undergraduate internships and co-op programs in cyber and technical disciplines.",
-  "last_checked": "2026-09-13",
-  "needs_check": "yes"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "cisa-niccs-catalog",
@@ -952,17 +953,18 @@
   "slug": "cyber-florida-cyberworks",
   "title": "CyberWorks Spring 2027",
   "organization": "Cyber Florida at USF",
-  "url": "https://cyberflorida.org/",
+  "url": "https://www.cyberflorida.org/cyberworks",
   "type": "course",
   "cycle_status": "Open",
   "deadline": "2027-01-13",
-  "deadline_note": "Applications 2026-10-01 to 2027-01-13; classes 2027-02-01 to 2027-04-23.",
-  "citizenship": "Unknown",
-  "eligibility": "Eligible Florida resident",
+  "deadline_note": "Apply by January 13, 2027. Classes run February 1 to April 23.",
+  "citizenship": "No citizenship rule posted",
+  "cost": "Free",
+  "eligibility": "Florida residents who are veterans, military members in their last year of service, military spouses, first responders, or government employees. No age rule is posted.",
   "location": "Virtual (Florida)",
   "counties": "hillsborough",
-  "summary": "Free Security+ preparation with an exam voucher for adult Florida residents.",
-  "last_checked": "2026-10-25"
+  "summary": "Free online Security+ classes with an exam voucher if you finish. You must complete a Cisco beginner course first.",
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "cyber-florida-k12",
@@ -1033,7 +1035,7 @@
   "eligibility": "Florida grades 6 to 12. Teams of 3 or 4. Invited schools only.",
   "location": "Not announced yet",
   "summary": "Free Florida cyber competition for grades 6 to 12. The date and location of the 2027 state championship are not announced yet.",
-  "last_checked": "2026-12-22"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "cyberpatriot",
@@ -1082,13 +1084,14 @@
   "url": "https://www.davidsongifted.org/gifted-programs/fellows-scholarship/",
   "type": "scholarship",
   "cycle_status": "Open",
-  "deadline_note": "Deadline not posted (2026 was 2026-02-18).",
+  "deadline": "2027-02-17",
+  "deadline_note": "Applications are due February 17, 2027.",
   "citizenship": "U.S. citizen or LPR living in U.S.",
   "cost": "$100,000, $50,000, $25,000",
   "eligibility": "Significant original work",
   "location": "United States",
   "summary": "For students age 18 or under with significant original work.",
-  "last_checked": "2026-10-25"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "dell-scholars",
@@ -1224,14 +1227,13 @@
   "work_type": "Internship",
   "cycle_status": "Open",
   "deadline": "2027-01-06",
-  "deadline_note": "5 pm ET 2027-01-06.",
+  "deadline_note": "Applications and recommendations are due January 6, 2027, at 5 PM Eastern.",
   "citizenship": "U.S. citizen or LPR",
   "pay": "Stipend",
   "cost": "Stipend",
   "location": "United States",
   "summary": "Paid national lab internships for community college students.",
-  "last_checked": "2026-10-25",
-  "needs_check": "yes"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "doe-cyberforce",
@@ -1543,6 +1545,23 @@
   "last_checked": "2026-12-31"
  },
  {
+  "slug": "fsu-young-scholars-2027",
+  "title": "FSU Young Scholars Program, summer 2027",
+  "organization": "Florida State University",
+  "url": "https://ysp.osta.fsu.edu/",
+  "type": "program",
+  "cycle_status": "Open",
+  "deadline": "2027-02-15",
+  "deadline_note": "Applications and recommendations are due February 15.",
+  "citizenship": "Florida residents. No citizenship rule posted.",
+  "cost": "Free. FSU covers housing, meals, and classes.",
+  "eligibility": "Students finishing 11th grade at a Florida high school, with a 3.0 GPA, a top 10% math test score, and Pre-Calculus done or in progress. No age rule is posted.",
+  "location": "Florida State University, Tallahassee",
+  "counties": "leon",
+  "summary": "A free six-week summer program in math and science on the FSU campus, June 6 to July 17, 2027.",
+  "last_checked": "2027-01-01"
+ },
+ {
   "slug": "gates-scholarship",
   "title": "The Gates Scholarship",
   "organization": "The Gates Scholarship",
@@ -1669,12 +1688,12 @@
   "organization": "Hack The Box",
   "url": "https://www.hackthebox.com",
   "type": "course",
+  "cycle_status": "Rolling",
   "deadline_note": "Free and paid tiers",
   "citizenship": "Unknown",
-  "eligibility": "Mid / Advanced",
+  "eligibility": "For people with some experience. If you are under 18, a parent or guardian must fill out a consent form before you sign up.",
   "summary": "Hands-on offensive security labs and pro labs for intermediate and advanced practitioners.",
-  "last_checked": "2026-09-13",
-  "needs_check": "yes"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "hagan-scholarship",
@@ -1772,14 +1791,15 @@
   "type": "internship",
   "work_type": "Internship",
   "cycle_status": "Not yet posted",
-  "deadline_note": "2026 window January to 2026-03-13; start 2026-06-08; 2027 not posted.",
+  "deadline_note": "2027 dates are not posted. In 2026, sign-ups opened in January and closed March 13.",
   "ages": "16 to any",
   "pay": "Paid, 8 weeks",
   "cost": "Paid, 8 weeks",
+  "eligibility": "High school juniors and graduating seniors who live in Hillsborough County, with a 2.0 GPA",
   "location": "Florida",
   "counties": "hillsborough",
-  "summary": "Paid 8-week county government internship for Hillsborough County Public Schools students age 16 and older.",
-  "last_checked": "2026-10-25"
+  "summary": "A paid 8-week summer internship with county government, for juniors and graduating seniors age 16 and up.",
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "hispanic-scholarship-fund",
@@ -2046,15 +2066,17 @@
   "url": "https://goodwillnorthfl.org/mayors-youth-at-work-partnership-myawp/",
   "type": "internship",
   "work_type": "Summer Job",
-  "cycle_status": "Not yet posted",
-  "deadline_note": "Fall 2026 deadline 2026-08-19; summer 2027 not posted.",
+  "cycle_status": "Open",
+  "deadline": "2027-04-16",
+  "deadline_note": "Summer 2027 applications close April 16, 2027, at 11:59 PM. Spots are limited.",
   "ages": "16 to 24",
-  "pay": "$13 per hour, up to 25 hours per week",
-  "cost": "$13 per hour, up to 25 hours per week",
+  "pay": "Paid. The hourly rate is not posted for summer 2027.",
+  "cost": "Paid. The hourly rate is not posted for summer 2027.",
+  "eligibility": "Duval County residents, ages 16 to 21 in school (22 with special needs), or 16 to 24 if not in school and not working. Other rules apply.",
   "location": "Florida",
   "counties": "duval",
   "summary": "Paid work for ages 16-21 in school and 16-24 out of school in Duval County.",
-  "last_checked": "2026-10-25"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "jefferson-schools-digital-it",
@@ -2080,14 +2102,15 @@
   "type": "internship",
   "work_type": "Summer Job",
   "cycle_status": "Rolling",
-  "deadline_note": "Year-round.",
+  "deadline_note": "Apply any time. It depends on open spots.",
   "ages": "15 to any",
   "pay": "Minimum wage; 15 hours in school, 30 in summer",
   "cost": "Minimum wage; 15 hours in school, 30 in summer",
+  "eligibility": "Pinellas County Schools students, from age 15 until they graduate",
   "location": "Florida",
   "counties": "pinellas",
   "summary": "Year-round paid jobs for Pinellas County Schools students from age 15 through graduation. 185 slots.",
-  "last_checked": "2026-10-25"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "khan-academy-computing",
@@ -2378,30 +2401,32 @@
   "type": "internship",
   "work_type": "Internship",
   "cycle_status": "Not yet posted",
-  "deadline_note": "2026 deadline 2026-05-01; program 2026-07-01 to 2026-08-02; 2027 not posted.",
+  "deadline_note": "2027 dates are not posted. Ask your school counselor or call 305-693-3005.",
+  "ages": "15 to 18",
   "pay": "Paid, 30 hours per week, 5 weeks",
   "cost": "Paid, 30 hours per week, 5 weeks",
+  "eligibility": "Miami-Dade public school students going into grades 10 to 12, ages 15 to 18",
   "location": "Florida",
   "counties": "miami-dade",
   "summary": "Paid summer internship for grades 10-12. Earn high school credit plus Miami Dade College dual enrollment credit.",
-  "last_checked": "2026-10-25"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "miami-dade-tech-magnets",
   "title": "Miami-Dade cybersecurity, AI, and coding magnets",
   "organization": "Miami-Dade County Public Schools",
-  "url": "https://yourchoicemiami.org/files/2026/03/MAGNET-CATALOG2026-2027-ENG.pdf",
+  "url": "https://yourchoicemiami.org/magnet-application",
   "type": "program",
   "cycle_status": "Open",
   "deadline": "2027-01-15",
-  "deadline_note": "The district lists January 15 as the deadline every year. Confirm the time on its page.",
+  "deadline_note": "Applications are open. The last day is January 15, and late ones are not accepted.",
   "citizenship": "No citizenship rule posted",
   "cost": "Free public school classes",
   "eligibility": "Miami-Dade students entering grades 6 to 12. Some programs ask for a GPA or certain classes.",
   "location": "High schools and middle schools across Miami-Dade",
   "counties": "miami-dade",
   "summary": "Cybersecurity at Barbara Goleman, Miami Sunset, and Robert Morgan. AI at Felix Varela, Miami Edison, and Westland Hialeah. Many more schools have coding, networking, game design, and robotics.",
-  "last_checked": "2026-12-31"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "microsoft-explore",
@@ -3099,6 +3124,22 @@
   "last_checked": "2026-12-30"
  },
  {
+  "slug": "reagan-florida-scholarship-2027",
+  "title": "Ronald Reagan Florida Scholarship, 2027",
+  "organization": "Ronald Reagan Presidential Foundation and Institute",
+  "url": "https://www.reaganfoundation.org/education/ronald-reagan-florida-scholarship-program",
+  "type": "scholarship",
+  "cycle_status": "Open",
+  "deadline": "2027-02-01",
+  "deadline_note": "Closes February 1, 2027, at 3 PM Central, which is 4 PM Eastern.",
+  "citizenship": "U.S. citizens",
+  "cost": "$10,000 award",
+  "eligibility": "Florida residents graduating from high school in winter 2026 or spring 2027. Homeschool students can apply. Check the page for other rules.",
+  "location": "Florida",
+  "summary": "Three Florida high school seniors get $10,000 each for college. It is new for 2027.",
+  "last_checked": "2027-01-01"
+ },
+ {
   "slug": "regeneron-sts-2027",
   "title": "Regeneron Science Talent Search 2027",
   "organization": "Society for Science",
@@ -3358,33 +3399,34 @@
   "slug": "swe-collegiate-scholarships",
   "title": "SWE Collegiate and Graduate Scholarships",
   "organization": "Society of Women Engineers",
-  "url": "https://swe.org/scholarships/",
+  "url": "https://swe.org/apply-for-a-swe-scholarship/",
   "type": "scholarship",
-  "cycle_status": "Not yet posted",
+  "cycle_status": "Open",
   "deadline": "2027-02-01",
-  "deadline_note": "Opens 2026-12-01.",
+  "deadline_note": "Applications are open. Closes February 1, 2027.",
   "citizenship": "Global",
   "cost": "400 awards, $1.7 million pool",
-  "eligibility": "ABET-accredited program",
+  "eligibility": "College students entering sophomore year or higher, and graduate students. 3.0 GPA. Undergraduates must be in an ABET-accredited program.",
   "location": "United States",
   "summary": "400 awards for undergraduates (sophomore and up) and graduate students in ABET-accredited programs.",
-  "last_checked": "2026-10-25"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "swe-emerging-first-year",
   "title": "SWE Emerging First Year Scholarship",
   "organization": "Society of Women Engineers",
-  "url": "https://swe.org/scholarships/",
+  "url": "https://swe.org/apply-for-a-swe-scholarship/",
   "type": "scholarship",
   "cycle_status": "Not yet posted",
   "deadline": "2027-03-31",
-  "deadline_note": "Opens 2027-02-08.",
+  "deadline_note": "Opens February 8, 2027. Closes March 31, 2027.",
+  "next_cycle_expected": "Opens February 8, 2027",
   "citizenship": "Global",
   "cost": "Part of pool",
   "eligibility": "3.5 GPA; ABET program",
   "location": "United States",
   "summary": "For high school seniors entering ABET engineering programs.",
-  "last_checked": "2026-10-25"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "taco-bell-live-mas",
@@ -3457,15 +3499,16 @@
   "slug": "technovation-girls",
   "title": "Technovation Challenge (Technovation Girls)",
   "organization": "Technovation",
-  "url": "https://www.technovation.org/",
+  "url": "https://technovationchallenge.org/competition/",
   "type": "competition",
   "cycle_status": "Open",
-  "deadline_note": "Sign-up is open. The final date was not on the pages checked, so look for it when you sign up.",
+  "deadline": "2027-03-11",
+  "deadline_note": "Sign up by March 11, 2027, at 6:59 PM Eastern. Projects are due May 5 at 8 PM Eastern.",
   "citizenship": "Unknown",
   "cost": "Free",
   "eligibility": "Ages 8 to 18, in a team with a mentor. An older page says only girls can submit a project, so read the current rules before you sign up.",
   "summary": "Global app and AI entrepreneurship challenge for girls - free to participate.",
-  "last_checked": "2026-12-31"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "threatlocker-cyber-hero-intern",
@@ -3521,6 +3564,24 @@
   "eligibility": "Undergrad / Grad",
   "summary": "A flagship SFS program at an NSA CAE-CO institution with strong NSA/CIA placement.",
   "last_checked": "2026-09-13"
+ },
+ {
+  "slug": "uf-gator-ai-camp-2027",
+  "title": "UF Gator AI Camp, summer 2027",
+  "organization": "University of Florida",
+  "url": "https://www.cpet.ufl.edu/students/uf-cpet-summer-programs/gator-artificial-intelligence-camp/",
+  "type": "program",
+  "cycle_status": "Not yet posted",
+  "deadline": "2027-02-24",
+  "deadline_note": "Opens January 6, 2027. Everything is due February 24.",
+  "next_cycle_expected": "Opens January 6, 2027",
+  "citizenship": "No citizenship rule posted",
+  "cost": "$1,800 plus a $25 application fee. Some need-based aid and fee waivers.",
+  "eligibility": "Florida students in 9th or 10th grade now. No minimum GPA. No age rule is posted.",
+  "location": "University of Florida, Gainesville",
+  "counties": "alachua",
+  "summary": "A two-week camp about artificial intelligence. Students live on the UF campus, July 18 to 30, 2027.",
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "um-cimas-undergrad-internship",
@@ -3618,6 +3679,21 @@
   "needs_check": "yes"
  },
  {
+  "slug": "usf-cyber-ai-scholars",
+  "title": "USF Cyber/AI Scholars",
+  "organization": "University of South Florida",
+  "url": "https://www.usf.edu/ai-cybersecurity-computing/academics/cyber-florida.aspx",
+  "type": "program",
+  "cycle_status": "Rolling",
+  "deadline_note": "No deadline is posted.",
+  "citizenship": "No citizenship rule posted",
+  "cost": "No cost is posted. Ask before you apply.",
+  "eligibility": "A 3.5 weighted GPA, at least two credits in one of the listed career programs, and a counselor's recommendation. No age rule is posted.",
+  "location": "Florida",
+  "summary": "An honor for Florida high school students who take cybersecurity, computer systems, or artificial intelligence classes at school.",
+  "last_checked": "2027-01-01"
+ },
+ {
   "slug": "usf-defense-internships",
   "title": "Government service internships at USF",
   "organization": "USF Institute of Applied Engineering",
@@ -3687,7 +3763,7 @@
   "url": "https://uwf.edu/centers/cybersecurity-and-ai/community-outreach/summer-cyber-experience/",
   "type": "program",
   "cycle_status": "Not yet posted",
-  "deadline_note": "Check the page to see when sign-ups open. Questions? Email cyberai@uwf.edu.",
+  "deadline_note": "Sign-up dates are not posted. Questions? Email cyberai@uwf.edu.",
   "ages": "13 to any",
   "citizenship": "No citizenship rule posted",
   "cost": "Free",
@@ -3695,7 +3771,7 @@
   "location": "220 W. Garden St, Pensacola",
   "counties": "escambia, santa-rosa",
   "summary": "Free week-long camps in downtown Pensacola: June 7 to 11 and June 21 to 25, 2027.",
-  "last_checked": "2026-12-31"
+  "last_checked": "2027-01-01"
  },
  {
   "slug": "va-gi-bill-cyber",
