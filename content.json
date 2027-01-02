@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedOn": "2026-12-31",
+  "checkedOn": "2027-01-01",
   "openings": [
     {
       "id": "td-synnex",
@@ -16,6 +16,19 @@
       "tip": "Tracks include IT, cloud, and AI. You would be in the office three days a week.",
       "url": "https://synnex.wd5.myworkdayjobs.com/en-US/tdsynnexcareers/job/Summer-2027-Internship-Program---Technical--Applied-Innovation-Track----Information-Technology---Supply-Chain---Systems-and-Cloud---Artificial-Intelligence_R56571",
       "florida": true
+    },
+    {
+      "id": "amazon-future-engineer",
+      "name": "Amazon Future Engineer Scholarship, 2027",
+      "org": "Amazon",
+      "who": "High school seniors with a 2.3 GPA and financial need",
+      "level": "High school",
+      "where": "Any state",
+      "pay": "This is a scholarship, not a job. Up to $40,000 over four years.",
+      "citizenship": "Must be allowed to work in the U.S.",
+      "closes": "2027-01-05",
+      "tip": "Your teacher's recommendation is due January 8. If you have not taken a computer science, engineering, or robotics course, you can take an Amazon test instead.",
+      "url": "https://www.amazonfutureengineer.com/scholarships"
     },
     {
       "id": "doe-suli-cci",
@@ -35,7 +48,7 @@
       "id": "gwc-pathways",
       "name": "Girls Who Code Pathways, spring 2027",
       "org": "Girls Who Code",
-      "who": "Girls and non-binary students in grades 9 to 12",
+      "who": "Girls and non-binary students in grades 9 to 12, ages 13 to 19 in the U.S.",
       "level": "High school",
       "where": "Online",
       "pay": "Free to join, not paid",
@@ -77,13 +90,13 @@
       "id": "cyberworks",
       "name": "CyberWorks, February to April 2027",
       "org": "Cyber Florida at USF",
-      "who": "Adults changing careers, veterans, military spouses, and first responders",
+      "who": "Florida veterans, military members in their last year of service, military spouses, first responders, and government employees",
       "level": "Adults",
       "where": "Online, Florida residents",
       "pay": "Free, with a Security+ exam voucher",
-      "citizenship": "Florida residents",
+      "citizenship": "Florida residents. No citizenship rule posted.",
       "closes": "2027-01-13",
-      "tip": "Finish the free Cisco Introduction to Cybersecurity course first. It is required.",
+      "tip": "Finish the free Cisco Introduction to Cybersecurity course first. It is required. Classes run February 1 to April 23. No age rule is posted.",
       "url": "https://www.cyberflorida.org/cyberworks",
       "florida": true
     },
@@ -98,7 +111,8 @@
       "citizenship": "Open to U.S. and non-U.S. citizens",
       "closes": "2027-01-17",
       "tip": "About 20 spots. It runs June 7 to August 13. Python and some quantum background help.",
-      "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool"
+      "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool",
+      "closesNote": "11:59 PM Eastern"
     },
     {
       "id": "cisa-sfs-intern",
@@ -126,7 +140,7 @@
       "citizenship": "U.S. citizens",
       "closes": "2027-01-25",
       "closesNote": "11:59 PM Eastern",
-      "tip": "Resumes are pulled in batches. The next cutoffs are January 1, January 18, and January 25.",
+      "tip": "Resumes are pulled in batches. The next cutoffs are January 18 and January 25.",
       "url": "https://www.usajobs.gov/job/893080300",
       "florida": true
     },
@@ -134,15 +148,30 @@
       "id": "nih-sip",
       "name": "NIH Summer Internship Program 2027",
       "org": "National Institutes of Health",
-      "who": "Students who are 18 by September 30, 2027",
+      "who": "College students, and high school seniors who graduate before it starts. Most must be 18 by September 30, 2027.",
       "level": "College",
       "where": "Maryland and other NIH campuses",
       "pay": "Paid stipend",
       "citizenship": "U.S. citizens and permanent residents",
       "closes": "2027-01-26",
       "closesNote": "noon Eastern",
-      "tip": "Computer science and bioinformatics count. After you apply, email the scientists you want to work with. Housing is not included.",
+      "tip": "Reference letters are due February 2 at noon Eastern. Computer science and bioinformatics count. After you apply, email the scientists you want to work with. Housing is not included.",
       "url": "https://www.training.nih.gov/research-training/pb/sip/"
+    },
+    {
+      "id": "reagan-florida-scholarship",
+      "name": "Ronald Reagan Florida Scholarship, 2027",
+      "org": "Ronald Reagan Presidential Foundation and Institute",
+      "who": "Florida high school seniors, including homeschool students",
+      "level": "High school",
+      "where": "Florida",
+      "pay": "This is a scholarship, not a job. Three students get $10,000 each.",
+      "citizenship": "U.S. citizens who live in Florida",
+      "closes": "2027-02-01",
+      "closesNote": "4 PM Eastern",
+      "tip": "New for 2027. You must graduate in winter 2026 or spring 2027. Check the page for other rules, such as grades.",
+      "url": "https://www.reaganfoundation.org/education/ronald-reagan-florida-scholarship-program",
+      "florida": true
     },
     {
       "id": "bofa-student-leaders",
@@ -155,7 +184,7 @@
       "citizenship": "Must be allowed to work in the U.S.",
       "closes": "2027-02-15",
       "closesNote": "11:59 PM Eastern",
-      "tip": "This used to be for high school students. Older lists are wrong. You need a 3.0 GPA.",
+      "tip": "It is full time for seven weeks in June and July. This used to be for high school students. Older lists are wrong. You need a 3.0 GPA.",
       "url": "https://about.bankofamerica.com/en/making-an-impact/student-leaders-program-faq"
     },
     {
@@ -165,11 +194,11 @@
       "who": "Florida students finishing 11th grade, with a 3.0 GPA and a top 10% math test score",
       "level": "High school",
       "where": "Tallahassee, living on campus",
-      "pay": "This is a program, not a job. Cost is not posted, so ask.",
+      "pay": "Free. FSU covers housing, meals, and classes. This is a program, not a job.",
       "citizenship": "Florida residents. No citizenship rule posted.",
       "opens": "2027-01-01",
       "closes": "2027-02-15",
-      "tip": "Six weeks of math and science, June 6 to July 17. You need to have taken or be taking Pre-Calculus.",
+      "tip": "Six weeks of math and science, June 6 to July 17. Recommendations are due the same day. You need to have taken or be taking Pre-Calculus.",
       "url": "https://ysp.osta.fsu.edu/",
       "florida": true
     },
@@ -207,18 +236,31 @@
       "id": "jax-youth-at-work",
       "name": "Mayor's Youth at Work Partnership, summer 2027",
       "org": "Goodwill North Florida and Kids Hope Alliance",
-      "who": "Jacksonville teens. Check the page for ages.",
+      "who": "Duval County residents, ages 16 to 21 in school, or 16 to 24 if not in school and not working. Other rules apply.",
       "level": "High school",
       "where": "Duval County",
-      "pay": "Check the page",
+      "pay": "Paid. The hourly rate is not posted.",
       "citizenship": "Check the page",
       "closes": "2027-04-16",
       "tip": "Jobs cover many fields. Ask for a technology placement.",
       "url": "https://goodwillnorthfl.org/mayors-youth-at-work-partnership-myawp/",
-      "florida": true
+      "florida": true,
+      "closesNote": "11:59 PM"
     }
   ],
   "planAhead": [
+    {
+      "name": "UWF Cyber and AI Summer Camps, 2027",
+      "who": "Ages 13 and up by June 1. Free, in Pensacola.",
+      "when": "Camps run June 7 to 11 and June 21 to 25. Sign-up dates are not posted.",
+      "url": "https://uwf.edu/centers/cybersecurity-and-ai/community-outreach/summer-cyber-experience/"
+    },
+    {
+      "name": "Society of Women Engineers first-year scholarships",
+      "who": "High school seniors with a 3.5 GPA who plan to study in an ABET-accredited program",
+      "when": "Opens February 8, 2027, and closes March 31",
+      "url": "https://swe.org/apply-for-a-swe-scholarship/"
+    },
     {
       "name": "Palm Beach County School District summer internships",
       "who": "District juniors, seniors, and recent graduates. $15 an hour.",
@@ -296,7 +338,7 @@
     "hillsborough": [
       {
         "name": "RISE Internship Program",
-        "who": "Juniors and graduating seniors, 16 and up",
+        "who": "Juniors and graduating seniors, 16 and up, who live in the county and have a 2.0 GPA",
         "note": "Paid. 2027 dates are not posted yet.",
         "url": "https://hcfl.gov/about-hillsborough/jobs-and-benefits/rise-internship-program"
       },
@@ -317,14 +359,14 @@
       {
         "name": "City of St. Petersburg youth employment",
         "who": "Ages 14 to 21, depending on the program",
-        "note": "Summer jobs and internships with the city.",
+        "note": "Summer jobs and internships with the city. The Boley Centers summer program is for ages 15 to 24 in St. Petersburg and lists sign-ups from February 1 to May 15.",
         "url": "https://www.stpete.org/residents/education___youth_programs/youth_employment.php"
       }
     ],
     "broward": [
       {
         "name": "Summer Youth Employment Program 2027",
-        "who": "Ages 16 to 18",
+        "who": "Ages 16 to 18, living in Broward County, with a family income limit",
         "note": "$15 an hour, June 7 to August 3, 2027. Applications are open.",
         "url": "https://careersourcebroward.com/youth-services/syep"
       }
@@ -341,6 +383,12 @@
         "who": "College students",
         "note": "The college office that connects students with internships.",
         "url": "https://www.mdc.edu/mdcworks/"
+      },
+      {
+        "name": "Miami-Dade County government internships",
+        "who": "College and graduate students",
+        "note": "Paid jobs are posted on the county careers site. Sign-ups for winter and spring ended January 1, 2027.",
+        "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1547056672529572"
       }
     ],
     "palm-beach": [
@@ -380,8 +428,8 @@
     "duval": [
       {
         "name": "Mayor's Youth at Work Partnership",
-        "who": "Jacksonville teens",
-        "note": "Apply by April 16, 2027.",
+        "who": "Duval County residents, ages 16 to 21 in school, or 16 to 24 if not in school and not working. Other rules apply.",
+        "note": "Paid. Apply by April 16, 2027.",
         "closes": "2027-04-16",
         "url": "https://goodwillnorthfl.org/mayors-youth-at-work-partnership-myawp/"
       },
@@ -454,6 +502,14 @@
         "note": "Being restarted. Contact the college.",
         "url": "https://www.polk.edu/news/polk-state-college-announces-cybersecurity-registered-apprenticeship-program-in-partnership-with-florida-department-of-education/"
       }
+    ],
+    "manatee": [
+      {
+        "name": "Manatee County government internships",
+        "who": "Students 18 and up, or 16 with a parent's permission",
+        "note": "Pay and deadlines are not posted. Ask if there is a technology placement.",
+        "url": "https://www.mymanatee.org/services-and-amenities/service-listing/service-details/apply-for-an-internship"
+      }
     ]
   },
   "nationalGroups": [
@@ -520,7 +576,7 @@
       "name": "Technovation",
       "what": "Teams of 1 to 5 students, ages 8 to 18, build an app that solves a real problem. There is a girls track and a mixed track.",
       "cost": "Free",
-      "note": "Teams submit in May. Check the site for the exact date.",
+      "note": "Students and mentors must sign up by March 11, 2027. Projects are due May 5 at 8 PM Eastern. No one over 18 can compete.",
       "stages": [
         "Middle school",
         "High school",
@@ -882,7 +938,7 @@
       "place": "Broward County Convention Center, Fort Lauderdale",
       "florida": true,
       "what": "Hacker conference. Paid training runs May 10 to 13 in Sunny Isles Beach.",
-      "cost": "See the ticket page. 20% off through December 31, 2026.",
+      "cost": "See the ticket page",
       "age": "No age rule is posted. If you are under 18, ask before you buy a ticket.",
       "stages": [
         "College",
@@ -925,40 +981,31 @@
   ],
   "dueDates": [
     {
-      "date": "2026-12-31",
-      "what": "Send a talk idea to BSides Tampa, by 5 PM Eastern",
-      "stages": [
-        "College",
-        "Working adults",
-        "Teachers"
-      ],
-      "url": "https://bsidestampa.net/speak"
-    },
-    {
-      "date": "2026-12-31",
-      "what": "Last day to take the ISC2 CC exam with a free code you already have",
-      "stages": [
-        "College",
-        "Working adults"
-      ],
-      "url": "https://www.isc2.org/landing/1mcc"
-    },
-    {
-      "date": "2026-12-31",
-      "what": "HackMiami 20% ticket discount ends",
-      "stages": [
-        "College",
-        "Working adults"
-      ],
-      "url": "https://hackmiami.com/"
-    },
-    {
       "date": "2027-01-15",
       "what": "NICE K12 conference early price of $400 ends",
       "stages": [
         "Teachers"
       ],
       "url": "https://www.k12cybersecurityconference.org/register"
+    },
+    {
+      "date": "2027-01-15",
+      "what": "Apply for a Miami-Dade magnet school program. Late applications are not accepted",
+      "stages": [
+        "Middle school",
+        "High school"
+      ],
+      "url": "https://yourchoicemiami.org/magnet-application"
+    },
+    {
+      "date": "2027-02-15",
+      "what": "Schools invited to the CyberLaunch State Championship must say if they are coming",
+      "stages": [
+        "Middle school",
+        "High school",
+        "Teachers"
+      ],
+      "url": "https://www.cyberflorida.org/cyberlaunch"
     },
     {
       "date": "2027-02-28",
@@ -979,6 +1026,16 @@
         "Teachers"
       ],
       "url": "https://www.cylabacademy.org/"
+    },
+    {
+      "date": "2027-03-11",
+      "what": "Last day to sign up for Technovation, by 6:59 PM Eastern. Projects are due May 5",
+      "stages": [
+        "Middle school",
+        "High school",
+        "Teachers"
+      ],
+      "url": "https://technovationchallenge.org/competition/"
     },
     {
       "date": "2027-03-22",
@@ -1048,6 +1105,21 @@
       "dueNote": "register by February 16 at noon Eastern",
       "know": "Two programs share these dates. Envision Equity funds classroom projects. Learning and Leadership funds training, including for public college staff.",
       "url": "https://www.neafoundation.org/educator-grants-and-fellowships/"
+    },
+    {
+      "name": "Association of American Educators classroom grants",
+      "amount": "Up to $500",
+      "who": "All educators",
+      "audience": [
+        "Teachers"
+      ],
+      "due": [
+        "2027-03-01",
+        "2027-10-01"
+      ],
+      "dueNote": "the page lists March 1 and October 1 but no year",
+      "know": "Pays for classroom materials or training.",
+      "url": "https://www.aaeteachers.org/awards"
     },
     {
       "name": "Toshiba grants for grades 6 to 12",
@@ -1206,6 +1278,14 @@
       "audience": [
         "Schools and districts"
       ]
+    },
+    {
+      "name": "eCYBERMISSION mini-grants",
+      "detail": "For teachers and program leaders who run this science and technology contest with students. This year's deadline was November 11, 2026. The next dates are not posted.",
+      "url": "https://ecybermission.com/MiniGrantProgram",
+      "audience": [
+        "Teachers"
+      ]
     }
   ],
   "uwfCourses": [
@@ -1214,47 +1294,47 @@
       "start": "2027-02-01",
       "end": "2027-04-02",
       "k12Only": true,
-      "note": "Nine weeks. Expects experience"
+      "note": "Nine weeks. Only for Florida state and local government workers. You need Network+, Security+, or the same knowledge, plus work experience or a degree."
     },
     {
       "name": "AI program manager prep (EC-Council CAIPM)",
       "start": "2027-02-01",
       "end": "2027-04-02",
       "k12Only": true,
-      "note": "Nine weeks"
+      "note": "Nine weeks. Only for Florida state and local government workers. You need a listed certification, a degree, or five years of experience."
     },
     {
       "name": "Security+ prep",
       "start": "2027-02-08",
       "end": "2027-04-09",
       "k12Only": true,
-      "note": "Nine weeks"
+      "note": "Nine weeks. Only for Florida state and local government workers. You need six months of IT experience, or a recent technical diploma or degree."
     },
     {
       "name": "AI Ready",
       "start": "2027-03-01",
       "k12Only": false,
-      "note": "Seven hours, at your own pace"
+      "note": "Seven hours, at your own pace. For Florida residents with a Florida driver license or ID."
     },
     {
       "name": "Cyber Ready",
       "start": "2027-03-01",
       "k12Only": false,
-      "note": "Seven hours, at your own pace"
+      "note": "Seven hours, at your own pace. For Florida residents with a Florida driver license or ID."
     },
     {
       "name": "Applied AI",
       "start": "2027-03-15",
       "end": "2027-03-26",
       "k12Only": false,
-      "note": "Two weeks online"
+      "note": "Two weeks online. For Florida residents with a Florida driver license or ID."
     },
     {
       "name": "Cyber Defense and Incident Response",
       "start": "2027-04-05",
       "end": "2027-04-16",
       "k12Only": false,
-      "note": "Two weeks online"
+      "note": "Two weeks online. For Florida residents with a Florida driver license or ID and six months of IT or cybersecurity experience."
     }
   ],
   "firstCerts": [
